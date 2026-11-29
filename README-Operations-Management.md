@@ -4,14 +4,14 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-43 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+44 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Republic Finance** | 🆕 Branch Operations Intern | 🇺🇸 Goose Creek, SC | $15 | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/branch-operations-intern-846e799f?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **Manulife Financial** | 🆕 Operations Analyst Intern | 🇺🇸 Boston, MA | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operations-analyst-intern-fd6d7fd5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Republic Finance** | Branch Operations Intern | 🇺🇸 Goose Creek, SC | $15 | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/branch-operations-intern-846e799f?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Manulife Financial** | Operations Analyst Intern | 🇺🇸 Boston, MA | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operations-analyst-intern-fd6d7fd5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Lucid Motors** | Fleet Operations Intern | 🇺🇸 Amsterdam, NH | — | On-site | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/fleet-operations-intern-be302d75?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Lucid Motors** | Logistics Operation Intern | 🇺🇸 Amsterdam, NH | — | On-site | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/logistics-operation-intern-ecba8767?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Vital Lyfe** | Supply Chain Engineer Internship - Summer 2027 | 🇺🇸 Los Angeles, CA | $28–30/hr | On-site | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/supply-chain-engineer-internship-summer-2027-36b16727?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
@@ -33,6 +33,7 @@
 | **KEITH** | Transportation - Civil Engineering Internship - Summer 2027 | 🇺🇸 Miami, FL | — | On-site | Nov 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/transportation-civil-engineering-internship-summer-2027-262480a5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Dairy Farmers of<br>America** | Summer 2027 - Operations Intern | 🇺🇸 Rochester, MN | — | On-site | Nov 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-operations-intern-9ac4e9e9?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Enterprise** | Vehicle Licensing Operations Internship - Summer 2027 | 🇺🇸 St. Louis, MO | $16 | — | Nov 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/vehicle-licensing-operations-internship-summer-2027-8d81c0de?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Hitachi Vantara** | Supply Chain &amp; Logistics Internship | 🇺🇸 MI | — | On-site | Nov 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/supply-chain-logistics-internship-c36c85d5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Portland General<br>Electric Company** | PGE Summer Intern – Graduate Business or Technical Intern, Grid Operations | 🇺🇸 Tualatin, OR | — | On-site | Nov 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/pge-summer-intern-graduate-business-or-technical-intern-grid-2502cd0d?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **RTX** | SkillBridge: Logistics Analyst | 🇺🇸 External, NH | — | On-site | Nov 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/skillbridge-logistics-analyst-8f09f9da?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **ASML** | Internship - Sustaining Operations &amp; Digital Solutions Specialist | 🇺🇸 Chandler, AZ | — | On-site | Nov 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-sustaining-operations-digital-solutions-396acb27?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |

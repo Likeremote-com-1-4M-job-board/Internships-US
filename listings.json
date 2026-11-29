@@ -1,20 +1,75 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-11-28T19:58:49.201Z",
-		"hash": "f2bd508cc16d187265dcb169003a5e4c20be2ab4ede015957fe66d242ad95208",
-		"open_total": 14239,
+		"generated_at": "2026-11-29T07:22:04.342Z",
+		"hash": "49ab696e046c7a491e1babed9bb5ff1c5a0b04369477ec5e1c2ecad826f5f07e",
+		"open_total": 13982,
 		"regions": {
 			"us": {
-				"feed_count": 14239,
+				"feed_count": 13982,
 				"listed": 1000,
-				"closed": 158
+				"closed": 166
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "lucera-2027-summer-internship-45e41477",
+					"company": "Cantor Fitzgerald",
+					"title": "Lucera – 2027 Summer Internship",
+					"city": "New York, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-28",
+					"category": "other"
+				},
+				{
+					"slug": "electrical-design-intern-engineer-hardware-d8123f3b",
+					"company": "General Dynamics Mission Systems",
+					"title": "Electrical Design Intern Engineer -Hardware",
+					"city": "Pittsfield, MA",
+					"country_code": "US",
+					"work_mode": null,
+					"salary": "$26.00 – $29.25",
+					"posted": "2026-11-28",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "escort-facility-maintenance-intern-f7300c25",
+					"company": "The Pennsylvania State University",
+					"title": "Escort/Facility Maintenance Intern",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-11-28",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "connecticut-innovations-i-summer-internship-program-c05adbb0",
+					"company": "Connecticut Innovations",
+					"title": "Connecticut Innovations I Summer Internship Program",
+					"city": "New Haven, CT",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "20 – 25 / hour",
+					"posted": "2026-11-28",
+					"category": "other"
+				},
+				{
+					"slug": "growth-marketing-intern-new-grad-4d25fc3e",
+					"company": "Clera",
+					"title": "Growth & Marketing Intern / New-Grad",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-28",
+					"category": "marketing"
+				},
 				{
 					"slug": "planning-intern-df34327e",
 					"company": "Toole Design Group LLC",
@@ -564,6 +619,17 @@
 					"salary": null,
 					"posted": "2026-11-26",
 					"category": "other"
+				},
+				{
+					"slug": "fashion-vertical-content-operation-project-intern-lemon8-us-31b7c305",
+					"company": "ByteDance",
+					"title": "Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start",
+					"city": "New York, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-26",
+					"category": "marketing"
 				},
 				{
 					"slug": "product-marketing-mba-intern-contract-1bdeae82",
@@ -4163,6 +4229,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "c-developer-intern-81ee72f5",
+					"company": "MANTECH",
+					"title": "C++ Developer Intern",
+					"city": "Lexington Park, MD",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-25",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "software-engineer-intern-f65a5e4f",
 					"company": "L3Harris Technologies",
 					"title": "Software Engineer Intern",
@@ -4304,17 +4381,6 @@
 					"salary": null,
 					"posted": "2026-11-25",
 					"category": "other"
-				},
-				{
-					"slug": "state-street-enterprise-risk-management-quantitative-risk-d954e56e",
-					"company": "SSBT",
-					"title": "State Street Enterprise Risk Management - Quantitative Risk Internship - 2027 Summer Internship",
-					"city": "Clifton, NJ",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-25",
-					"category": "finance"
 				},
 				{
 					"slug": "2027-summer-intern-aerostructures-intern-6472-6427-6415-e659a448",
@@ -5140,17 +5206,6 @@
 					"salary": "$30",
 					"posted": "2026-11-24",
 					"category": "other"
-				},
-				{
-					"slug": "forensic-accounting-internship-summer-2027-b587673d",
-					"company": "J.S. Held LLC",
-					"title": "Forensic Accounting Internship - Summer 2027",
-					"city": "New York, NY",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$20 – $25",
-					"posted": "2026-11-24",
-					"category": "finance"
 				},
 				{
 					"slug": "emerging-talent-industrial-engineering-intern-summer-2027-6b7ec14c",
@@ -6110,17 +6165,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "intern-finance-summer-2027-65e7802c",
-					"company": "Highgate",
-					"title": "Intern - Finance (Summer 2027)",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": null,
-					"salary": "$20",
-					"posted": "2026-11-24",
-					"category": "finance"
-				},
-				{
 					"slug": "audit-internship-summer-2028-3bb7c00e",
 					"company": "Wipfli",
 					"title": "Audit Internship, Summer 2028",
@@ -6372,6 +6416,50 @@
 					"salary": "$30 – $36",
 					"posted": "2026-11-24",
 					"category": "software-engineering"
+				},
+				{
+					"slug": "supply-chain-logistics-internship-c36c85d5",
+					"company": "Hitachi Vantara",
+					"title": "Supply Chain & Logistics Internship",
+					"city": "MI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "operations"
+				},
+				{
+					"slug": "marketing-intern-04d301c0",
+					"company": "Hitachi Vantara",
+					"title": "Marketing Intern",
+					"city": "MI",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "marketing"
+				},
+				{
+					"slug": "information-technology-internship-f8fbde3c",
+					"company": "Hitachi Vantara",
+					"title": "Information Technology Internship",
+					"city": "MI",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "other"
+				},
+				{
+					"slug": "finance-internship-f6943c39",
+					"company": "Hitachi Vantara",
+					"title": "Finance Internship",
+					"city": "MI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "finance"
 				},
 				{
 					"slug": "gdit-summer-internship-program-summer-2027-business-strategy-20a76b99",
@@ -6803,17 +6891,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "accounting-intern-winter-2027-650e064a",
-					"company": "RTX",
-					"title": "Accounting Intern (Winter 2027)",
-					"city": "CT",
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "finance"
-				},
-				{
 					"slug": "software-engineering-intern-summer-2027-2acca7c0",
 					"company": "RTX",
 					"title": "Software Engineering Intern (Summer 2027)",
@@ -6867,17 +6944,6 @@
 					"salary": null,
 					"posted": "2026-11-24",
 					"category": "other"
-				},
-				{
-					"slug": "fpga-electrical-engineer-intern-summer-2027-3a929a83",
-					"company": "RTX",
-					"title": "FPGA Electrical Engineer Intern (Summer 2027)",
-					"city": "CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "manufacturing-engineer-intern-b8d95ba6",
@@ -7309,17 +7375,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "campus-recruiting-2027-investment-banking-summer-associate-6f3ecb72",
-					"company": "Pipersandler",
-					"title": "Campus Recruiting - 2027 Investment Banking Summer Associate - Healthcare Services & IT",
-					"city": "Chicago, IL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
 					"slug": "performance-nutrition-internship-spring-2027-70f149a7",
 					"company": "EXOS Works, LLC",
 					"title": "Performance Nutrition Internship - Spring 2027",
@@ -7450,17 +7505,6 @@
 					"salary": null,
 					"posted": "2026-11-24",
 					"category": "other"
-				},
-				{
-					"slug": "summer-2027-us-wealth-management-technology-internship-059386b5",
-					"company": "Royal Bank of Canada",
-					"title": "Summer 2027 US Wealth Management Technology Internship",
-					"city": "Minneapolis, MN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "finance"
 				},
 				{
 					"slug": "summer-2027-global-asset-management-distribution-internship-aa448e7f",
@@ -8008,17 +8052,6 @@
 					"city": null,
 					"country_code": "US",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
-					"slug": "family-footwear-sales-co-op-3d4d8037",
-					"company": "New Balance Athletics, Inc.",
-					"title": "Family Footwear Sales Co-op",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "Remote",
 					"salary": null,
 					"posted": "2026-11-24",
 					"category": "other"
@@ -8770,17 +8803,6 @@
 					"salary": null,
 					"posted": "2026-11-24",
 					"category": "finance"
-				},
-				{
-					"slug": "high-school-summer-intern-navicent-ga-c6f3794a",
-					"company": "Aurora Medical Group, Inc.",
-					"title": "High School Summer Intern - Navicent, GA",
-					"city": "Macon, GA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
 				},
 				{
 					"slug": "data-science-data-analytics-intern-9416e80f",
@@ -10752,17 +10774,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "health-safety-intern-fc564c5f",
-					"company": "Ejia",
-					"title": "Health & Safety Intern",
-					"city": "Chicago, IL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$22",
-					"posted": "2026-11-23",
-					"category": "other"
-				},
-				{
 					"slug": "intern-pipeline-technician-platteville-wi-10ee7b4b",
 					"company": "Berkshire Hathaway Energy",
 					"title": "Intern - Pipeline Technician (Platteville, WI)",
@@ -11003,20 +11014,117 @@
 					"salary": null,
 					"posted": "2026-11-23",
 					"category": "other"
-				},
-				{
-					"slug": "intern-pipeline-technician-paullina-ia-f36d369f",
-					"company": "Berkshire Hathaway Energy",
-					"title": "Intern - Pipeline Technician (Paullina, IA)",
-					"city": "Paullina, IA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-23",
-					"category": "software-engineering"
 				}
 			],
 			"closed": [
+				{
+					"slug": "state-street-enterprise-risk-management-quantitative-risk-d954e56e",
+					"company": "SSBT",
+					"title": "State Street Enterprise Risk Management - Quantitative Risk Internship - 2027 Summer Internship",
+					"city": "Clifton, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-25",
+					"category": "finance",
+					"closed_at": "2026-11-29"
+				},
+				{
+					"slug": "forensic-accounting-internship-summer-2027-b587673d",
+					"company": "J.S. Held LLC",
+					"title": "Forensic Accounting Internship - Summer 2027",
+					"city": "New York, NY",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$20 – $25",
+					"posted": "2026-11-24",
+					"category": "finance",
+					"closed_at": "2026-11-29"
+				},
+				{
+					"slug": "intern-finance-summer-2027-65e7802c",
+					"company": "Highgate",
+					"title": "Intern - Finance (Summer 2027)",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": null,
+					"salary": "$20",
+					"posted": "2026-11-24",
+					"category": "finance",
+					"closed_at": "2026-11-29"
+				},
+				{
+					"slug": "accounting-intern-winter-2027-650e064a",
+					"company": "RTX",
+					"title": "Accounting Intern (Winter 2027)",
+					"city": "CT",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "finance",
+					"closed_at": "2026-11-29"
+				},
+				{
+					"slug": "fpga-electrical-engineer-intern-summer-2027-3a929a83",
+					"company": "RTX",
+					"title": "FPGA Electrical Engineer Intern (Summer 2027)",
+					"city": "CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "hardware-engineering",
+					"closed_at": "2026-11-29"
+				},
+				{
+					"slug": "campus-recruiting-2027-investment-banking-summer-associate-6f3ecb72",
+					"company": "Pipersandler",
+					"title": "Campus Recruiting - 2027 Investment Banking Summer Associate - Healthcare Services & IT",
+					"city": "Chicago, IL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "other",
+					"closed_at": "2026-11-29"
+				},
+				{
+					"slug": "summer-2027-us-wealth-management-technology-internship-059386b5",
+					"company": "Royal Bank of Canada",
+					"title": "Summer 2027 US Wealth Management Technology Internship",
+					"city": "Minneapolis, MN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "finance",
+					"closed_at": "2026-11-29"
+				},
+				{
+					"slug": "family-footwear-sales-co-op-3d4d8037",
+					"company": "New Balance Athletics, Inc.",
+					"title": "Family Footwear Sales Co-op",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "other",
+					"closed_at": "2026-11-29"
+				},
+				{
+					"slug": "high-school-summer-intern-navicent-ga-c6f3794a",
+					"company": "Aurora Medical Group, Inc.",
+					"title": "High School Summer Intern - Navicent, GA",
+					"city": "Macon, GA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "other",
+					"closed_at": "2026-11-29"
+				},
 				{
 					"slug": "it-contracting-intern-6175e8db",
 					"company": "Ascension",
@@ -11075,18 +11183,6 @@
 					"salary": null,
 					"posted": "2026-11-25",
 					"category": "marketing",
-					"closed_at": "2026-11-28"
-				},
-				{
-					"slug": "c-developer-intern-81ee72f5",
-					"company": "MANTECH",
-					"title": "C++ Developer Intern",
-					"city": "Lexington Park, MD",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-25",
-					"category": "software-engineering",
 					"closed_at": "2026-11-28"
 				},
 				{
