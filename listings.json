@@ -1,20 +1,75 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-11-29T20:28:47.517Z",
-		"hash": "23b7a7fb1c2a9f042a17e6b4e6dae402d1d92e7f915475b9f98f78a8feeba5cd",
-		"open_total": 13917,
+		"generated_at": "2026-11-30T08:14:15.948Z",
+		"hash": "023f1f2076a5e81fa4ce3b9ccb731ddad51a6f46c563e41ad7f53d545b00fc31",
+		"open_total": 13663,
 		"regions": {
 			"us": {
-				"feed_count": 13917,
+				"feed_count": 13663,
 				"listed": 1000,
-				"closed": 166
+				"closed": 174
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "research-scientist-intern-pytorch-on-device-phd-75d34736",
+					"company": "Meta",
+					"title": "Research Scientist Intern, PyTorch On-Device (PhD)",
+					"city": "Menlo Park, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$7,650 – $12,667 / month",
+					"posted": "2026-11-29",
+					"category": "other"
+				},
+				{
+					"slug": "practice-operations-intern-mcw-medical-group-db1b90dd",
+					"company": "Mcw",
+					"title": "Practice Operations Intern - MCW Medical Group",
+					"city": "Milwaukee, WI",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "operations"
+				},
+				{
+					"slug": "intern-clinical-bioinformatics-c04243ac",
+					"company": "LabCorp",
+					"title": "Intern - Clinical Bioinformatics",
+					"city": "Westborough, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "other"
+				},
+				{
+					"slug": "strategy-operations-working-student-d48affc8",
+					"company": "Clera",
+					"title": "Strategy & Operations Working Student",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "other"
+				},
+				{
+					"slug": "strategic-operations-intern-e5bc49c7",
+					"company": "Clera",
+					"title": "Strategic Operations Intern",
+					"city": "New York, NY",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-11-29",
+					"category": "operations"
+				},
 				{
 					"slug": "lucera-2027-summer-internship-45e41477",
 					"company": "Cantor Fitzgerald",
@@ -418,28 +473,6 @@
 					"city": "Richmond, VA",
 					"country_code": "US",
 					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-11-27",
-					"category": "other"
-				},
-				{
-					"slug": "l-graduate-program-associate-vaccines-morristown-nj-r2870192-3fd051d1",
-					"company": "Sanofi Healthcare India Private Limited",
-					"title": "2027 Summer Intern Commercial Graduate Program Associate, Vaccines, Morristown, NJ",
-					"city": "Morristown, NJ",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-27",
-					"category": "other"
-				},
-				{
-					"slug": "e-program-associate-general-medicines-morristown-nj-r2870195-7d3799c1",
-					"company": "Sanofi Healthcare India Private Limited",
-					"title": "2027 Summer Intern Commercial Graduate Program Associate, General Medicines, Morristown, NJ",
-					"city": "Morristown, NJ",
-					"country_code": "US",
-					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-11-27",
 					"category": "other"
@@ -4394,39 +4427,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "intern-talent-development-ai-strategy-14cabd70",
-					"company": "Bread Financial Payments, Inc",
-					"title": "Intern - Talent Development AI Strategy",
-					"city": "Columbus, OH",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-25",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "intern-talent-optimization-d9a91c6e",
-					"company": "Bread Financial Payments, Inc",
-					"title": "Intern - Talent Optimization",
-					"city": "Columbus, OH",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-25",
-					"category": "other"
-				},
-				{
-					"slug": "state-street-investment-management-investment-solutions-2bef7c38",
-					"company": "SSBT",
-					"title": "State Street Investment Management - Investment Solutions Group - 2027 Summer Internship",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-25",
-					"category": "finance"
-				},
-				{
 					"slug": "webber-intern-i-waterworks-81519d8d",
 					"company": "EG8 PLW Waterworks, LLC",
 					"title": "Webber- Intern I- Waterworks",
@@ -7507,17 +7507,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "summer-2027-global-asset-management-distribution-internship-aa448e7f",
-					"company": "Royal Bank of Canada",
-					"title": "Summer 2027 Global Asset Management Distribution Internship - Boston, MA",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "finance"
-				},
-				{
 					"slug": "research-intern-multimodal-perception-vla-models-and-4ee108ca",
 					"company": "Siemens Healthineers",
 					"title": "Research Intern - Multimodal Perception, VLA Models, and Autonomous Robotics",
@@ -7868,28 +7857,6 @@
 					"salary": null,
 					"posted": "2026-11-24",
 					"category": "other"
-				},
-				{
-					"slug": "2027-computer-systems-intern-linthicum-md-4e76cfc0",
-					"company": "Northrop Grumman",
-					"title": "2027 Computer Systems Intern - Linthicum MD",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "other"
-				},
-				{
-					"slug": "2027-cybersecurity-intern-linthicum-md-814dd40b",
-					"company": "Northrop Grumman",
-					"title": "2027 Cybersecurity Intern - Linthicum MD",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-11-24",
-					"category": "software-engineering"
 				},
 				{
 					"slug": "dod-skillbridge-electronics-engineer-2-3-comms-networks-6d1d948e",
@@ -11014,9 +10981,138 @@
 					"salary": null,
 					"posted": "2026-11-23",
 					"category": "other"
+				},
+				{
+					"slug": "intern-pipeline-technician-paullina-ia-f36d369f",
+					"company": "Berkshire Hathaway Energy",
+					"title": "Intern - Pipeline Technician (Paullina, IA)",
+					"city": "Paullina, IA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-23",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "intern-pipeline-technician-s-sioux-city-ne-394530c8",
+					"company": "Berkshire Hathaway Energy",
+					"title": "Intern - Pipeline Technician (S Sioux City, NE)",
+					"city": "South Sioux City, NE",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-23",
+					"category": "other"
+				},
+				{
+					"slug": "intern-pipeline-technician-garner-ia-0bdd49ce",
+					"company": "Berkshire Hathaway Energy",
+					"title": "Intern - Pipeline Technician (Garner, IA)",
+					"city": "Garner, IA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-23",
+					"category": "software-engineering"
 				}
 			],
 			"closed": [
+				{
+					"slug": "l-graduate-program-associate-vaccines-morristown-nj-r2870192-3fd051d1",
+					"company": "Sanofi Healthcare India Private Limited",
+					"title": "2027 Summer Intern Commercial Graduate Program Associate, Vaccines, Morristown, NJ",
+					"city": "Morristown, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "e-program-associate-general-medicines-morristown-nj-r2870195-7d3799c1",
+					"company": "Sanofi Healthcare India Private Limited",
+					"title": "2027 Summer Intern Commercial Graduate Program Associate, General Medicines, Morristown, NJ",
+					"city": "Morristown, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-27",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "intern-talent-development-ai-strategy-14cabd70",
+					"company": "Bread Financial Payments, Inc",
+					"title": "Intern - Talent Development AI Strategy",
+					"city": "Columbus, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-25",
+					"category": "software-engineering",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "intern-talent-optimization-d9a91c6e",
+					"company": "Bread Financial Payments, Inc",
+					"title": "Intern - Talent Optimization",
+					"city": "Columbus, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-25",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "state-street-investment-management-investment-solutions-2bef7c38",
+					"company": "SSBT",
+					"title": "State Street Investment Management - Investment Solutions Group - 2027 Summer Internship",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-25",
+					"category": "finance",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "summer-2027-global-asset-management-distribution-internship-aa448e7f",
+					"company": "Royal Bank of Canada",
+					"title": "Summer 2027 Global Asset Management Distribution Internship - Boston, MA",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "finance",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "2027-computer-systems-intern-linthicum-md-4e76cfc0",
+					"company": "Northrop Grumman",
+					"title": "2027 Computer Systems Intern - Linthicum MD",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "other",
+					"closed_at": "2026-11-30"
+				},
+				{
+					"slug": "2027-cybersecurity-intern-linthicum-md-814dd40b",
+					"company": "Northrop Grumman",
+					"title": "2027 Cybersecurity Intern - Linthicum MD",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-11-24",
+					"category": "software-engineering",
+					"closed_at": "2026-11-30"
+				},
 				{
 					"slug": "state-street-enterprise-risk-management-quantitative-risk-d954e56e",
 					"company": "SSBT",

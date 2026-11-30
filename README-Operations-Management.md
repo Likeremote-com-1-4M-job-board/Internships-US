@@ -4,12 +4,14 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-44 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+46 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Mcw** | 🆕 Practice Operations Intern - MCW Medical Group | 🇺🇸 Milwaukee, WI | — | Hybrid | Nov 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/practice-operations-intern-mcw-medical-group-db1b90dd?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Clera** | 🆕 Strategic Operations Intern | 🇺🇸 New York, NY | — | Remote | Nov 29 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/strategic-operations-intern-e5bc49c7?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Republic Finance** | Branch Operations Intern | 🇺🇸 Goose Creek, SC | $15 | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/branch-operations-intern-846e799f?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Manulife Financial** | Operations Analyst Intern | 🇺🇸 Boston, MA | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operations-analyst-intern-fd6d7fd5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Lucid Motors** | Fleet Operations Intern | 🇺🇸 Amsterdam, NH | — | On-site | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/fleet-operations-intern-be302d75?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |

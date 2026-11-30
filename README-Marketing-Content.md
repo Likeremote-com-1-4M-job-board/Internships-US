@@ -10,7 +10,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Clera** | 🆕 Growth &amp; Marketing Intern / New-Grad | 🇺🇸 San Francisco, CA | — | On-site | Nov 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/growth-marketing-intern-new-grad-4d25fc3e?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Clera** | Growth &amp; Marketing Intern / New-Grad | 🇺🇸 San Francisco, CA | — | On-site | Nov 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/growth-marketing-intern-new-grad-4d25fc3e?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Trilon Group** | Marketing Intern | 🇺🇸 Charlotte, NC | — | On-site | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-intern-b6acc58c?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **O'Reilly Auto<br>Enterprises, LLC** | Co-OP - Advertising &amp; Marketing | 🇺🇸 United States | — | — | Nov 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/co-op-advertising-marketing-0226c878?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Lucid Motors** | Marketing Operations, Retail &amp; Experiential Intern | 🇺🇸 Amsterdam, NH | — | On-site | Nov 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-operations-retail-experiential-intern-6ba3f8a1?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
