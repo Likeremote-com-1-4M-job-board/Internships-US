@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-85 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+86 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -65,7 +65,7 @@
 | **KLA Corporation** | Internship: Uncertainty Quantification and Risk Analysis for CFD Models | 🇺🇸 Ann Arbor, MI | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-uncertainty-quantification-and-risk-analysis-for-412260f6?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Vertex<br>Pharmaceuticals** | Summer 2027 Intern, Tax Department | 🇺🇸 Boston, MA | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-intern-tax-department-bd68c6bb?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Royal Bank of<br>Canada** | Wealth Management Intern | 🇺🇸 Las Vegas, NV | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/wealth-management-intern-072e2e33?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **0USAble Mutual<br>Insurance Company** | Payment Integrity Intern | 🇺🇸 Little Rock, AR | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/payment-integrity-intern-a5fe180d?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Arkansas Blue<br>Cross and Blue<br>Shield** | Payment Integrity Intern | 🇺🇸 Little Rock, AR | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/payment-integrity-intern-a5fe180d?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **AmeriHome Mortgage<br>Company, LLC** | Summer 2027 Internship - San Diego, CA - Commercial Banking | 🇺🇸 San Diego, CA | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-internship-san-diego-ca-commercial-banking-f1f8c8e8?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Baird** | Internship - Investment Banking Analyst, Defense &amp; Government ( Tysons Corner, VA Summer 2028) | 🇺🇸 Tysons Corner, VA | — | Hybrid | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-investment-banking-analyst-defense-government-9b8c1ba5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Ryan Specialty,<br>LLC** | Underwriting Operations Intern | 🇺🇸 Chicago, IL | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/underwriting-operations-intern-a03d0dca?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
@@ -103,6 +103,7 @@
 | **Creative Spirit** | Summer 2027 Accounting Intern - Voya Financial | 🇺🇸 Remote | $23–27/hr | Remote | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-accounting-intern-voya-financial-8af5cd7c?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Creative Spirit** | Summer 2027 Finance Intern - Voya Financial | 🇺🇸 Remote | $23–27/hr | Remote | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-finance-intern-voya-financial-2a7147cc?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **D.A. Davidson** | Class of 2028 Financial Sponsors Group, Investment Banking - Summer Analyst | 🇺🇸 New York City, NY | $72k/yr | On-site | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/class-of-2028-financial-sponsors-group-investment-banking-ff7aa149?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Resultant** | M&amp;A Consulting Intern - (Hybrid in Chicago) | 🇺🇸 Chicago, IL | — | Hybrid | Dec 2 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/m-a-consulting-intern-hybrid-in-chicago-f2514271?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **SSBT** | State Street Investment Management - Investment Solutions Group - 2027 Summer Internship | 🇺🇸 Boston, MA | — | On-site | Nov 25 | 🔒 |
 | **SSBT** | State Street Enterprise Risk Management - Quantitative Risk Internship - 2027 Summer Internship | 🇺🇸 Clifton, NJ | — | On-site | Nov 25 | 🔒 |
 | **Royal Bank of<br>Canada** | Summer 2027 Global Asset Management Distribution Internship - Boston, MA | 🇺🇸 Boston, MA | — | On-site | Nov 24 | 🔒 |

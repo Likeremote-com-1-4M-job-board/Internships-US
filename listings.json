@@ -1,14 +1,14 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-06T07:27:32.040Z",
-		"hash": "d266a85f0fe855807d3ed7fd1174800721834b11c3bd1e7bc4749bdf22bca545",
-		"open_total": 12927,
+		"generated_at": "2026-12-06T20:28:07.684Z",
+		"hash": "ae3366199c5c30828fa439b5a8742fd2c6dd530b4e402d4b267e93617815e225",
+		"open_total": 12754,
 		"regions": {
 			"us": {
-				"feed_count": 12927,
+				"feed_count": 12754,
 				"listed": 1000,
-				"closed": 212
+				"closed": 217
 			}
 		}
 	},
@@ -149,7 +149,7 @@
 				},
 				{
 					"slug": "pharmacy-intern-9cvs-pharmacy-inc-fda579d2",
-					"company": "9CVS Pharmacy, Inc.",
+					"company": "CVS Health",
 					"title": "Pharmacy Intern",
 					"city": "Fayetteville, NC",
 					"country_code": "US",
@@ -160,7 +160,7 @@
 				},
 				{
 					"slug": "pharmacy-intern-9cvs-pharmacy-inc-5d80951b",
-					"company": "9CVS Pharmacy, Inc.",
+					"company": "CVS Health",
 					"title": "Pharmacy Intern",
 					"city": "SC",
 					"country_code": "US",
@@ -248,7 +248,7 @@
 				},
 				{
 					"slug": "foreign-pharmacy-grad-international-pharmacy-intern-r1041217-ac67eaed",
-					"company": "9CVS Pharmacy, Inc.",
+					"company": "CVS Health",
 					"title": "Foreign Pharmacy Grad - International Pharmacy Intern",
 					"city": "Columbia, MO",
 					"country_code": "US",
@@ -984,17 +984,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "niq-early-career-program-internship-intern-analyst-cs-2cf781a7",
-					"company": "GfK Bulgaria, Market Research Institute EOOD",
-					"title": "NIQ Early Career Program: Internship – Intern Analyst CS",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
-				},
-				{
 					"slug": "technology-student-intern-10708ec9",
 					"company": "CannonDesign",
 					"title": "Technology Student Intern",
@@ -1204,17 +1193,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "people-culture-internship-4e5ea53b",
-					"company": "AccorHotel",
-					"title": "People & Culture Internship",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
-				},
-				{
 					"slug": "civil-intern-a13d3022",
 					"company": "LaBella Associates",
 					"title": "Civil Intern",
@@ -1389,17 +1367,6 @@
 					"salary": null,
 					"posted": "2026-12-04",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "stagiair-maatschappelijke-betrokkenheid-hbo-wo-meewerkstage-ac1a3a38",
-					"company": "Vattenfall",
-					"title": "Stagiair Maatschappelijke Betrokkenheid HBO/WO – Meewerkstage",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
 				},
 				{
 					"slug": "cna-high-school-student-intern-48330bd9",
@@ -2283,7 +2250,7 @@
 				},
 				{
 					"slug": "workforce-planning-intern-7c681012",
-					"company": "0USAble Mutual Insurance Company",
+					"company": "Arkansas Blue Cross and Blue Shield",
 					"title": "Workforce Planning Intern",
 					"city": "Little Rock, AR",
 					"country_code": "US",
@@ -2811,7 +2778,7 @@
 				},
 				{
 					"slug": "controls-engineering-intern-e0bd1557",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "Controls Engineering Intern",
 					"city": "San Jose, CA",
 					"country_code": "US",
@@ -2822,7 +2789,7 @@
 				},
 				{
 					"slug": "electrical-engineering-intern-inverters-51328a30",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "Electrical Engineering Intern, Inverters",
 					"city": "Fremont, CA",
 					"country_code": "US",
@@ -2833,7 +2800,7 @@
 				},
 				{
 					"slug": "mlops-software-engineering-intern-ms-phd-b1a18730",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "MLOps Software Engineering Intern (MS/PhD)",
 					"city": "San Jose, CA",
 					"country_code": "US",
@@ -2844,7 +2811,7 @@
 				},
 				{
 					"slug": "data-science-intern-edge-ai-model-optimization-ms-phd-e08ad010",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "Data Science Intern, Edge AI / Model Optimization (MS/PhD)",
 					"city": "San Jose, CA",
 					"country_code": "US",
@@ -2855,7 +2822,7 @@
 				},
 				{
 					"slug": "fuel-cell-stack-reliability-intern-d3c7bd61",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "Fuel Cell Stack Reliability Intern",
 					"city": "San Jose, CA",
 					"country_code": "US",
@@ -2866,7 +2833,7 @@
 				},
 				{
 					"slug": "structural-analysis-fea-intern-modeling-46630b6e",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "Structural Analysis (FEA) Intern, Modeling",
 					"city": "San Jose, CA",
 					"country_code": "US",
@@ -2877,7 +2844,7 @@
 				},
 				{
 					"slug": "electrical-engineering-intern-microgrids-23f5a6c8",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "Electrical Engineering Intern, Microgrids",
 					"city": "Fremont, CA",
 					"country_code": "US",
@@ -2888,7 +2855,7 @@
 				},
 				{
 					"slug": "controls-engineering-intern-1136d257",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "Controls Engineering Intern",
 					"city": "San Jose, CA",
 					"country_code": "US",
@@ -3383,7 +3350,7 @@
 				},
 				{
 					"slug": "us-accredited-foreign-graduate-intern-3b38782c",
-					"company": "9CVS Pharmacy, Inc.",
+					"company": "CVS Health",
 					"title": "US Accredited Foreign Graduate Intern",
 					"city": "Columbus, IN",
 					"country_code": "US",
@@ -4703,7 +4670,7 @@
 				},
 				{
 					"slug": "workforce-and-rewards-summer-intern-boston-ma-college-4aa47a8c",
-					"company": "US05Mercer Investments LLC",
+					"company": "Marsh McLennan",
 					"title": "Workforce and Rewards Summer Intern- Boston MA- College Program 2027",
 					"city": "Boston",
 					"country_code": "US",
@@ -6176,17 +6143,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "support-specialist-internship-sap-authorization-management-fb92f714",
-					"company": "Delta Electronics",
-					"title": "Support Specialist Internship - SAP Authorization Management",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "2027-summer-intern-trust-compliance-raleigh-nc-a900eeb5",
 					"company": "First Citizens BancShares",
 					"title": "2027 Summer Intern - Trust & Compliance (Raleigh, NC)",
@@ -6218,17 +6174,6 @@
 					"salary": null,
 					"posted": "2026-12-03",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "events-marketing-sales-stagiair-d545f78b",
-					"company": "AccorHotel",
-					"title": "Events, Marketing & Sales Stagiair",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "€750",
-					"posted": "2026-12-03",
-					"category": "other"
 				},
 				{
 					"slug": "ai-solutions-intern-hr-technology-summer-2027-d5843452",
@@ -7101,7 +7046,7 @@
 				},
 				{
 					"slug": "engineering-intern-701256b2",
-					"company": "0TDW (US), Inc.",
+					"company": "T.D. Williamson",
 					"title": "Engineering Intern",
 					"city": "Tulsa, OK",
 					"country_code": "US",
@@ -7112,7 +7057,7 @@
 				},
 				{
 					"slug": "payment-integrity-intern-a5fe180d",
-					"company": "0USAble Mutual Insurance Company",
+					"company": "Arkansas Blue Cross and Blue Shield",
 					"title": "Payment Integrity Intern",
 					"city": "Little Rock, AR",
 					"country_code": "US",
@@ -7123,7 +7068,7 @@
 				},
 				{
 					"slug": "data-engineer-intern-88e38a1c",
-					"company": "0USAble Mutual Insurance Company",
+					"company": "Arkansas Blue Cross and Blue Shield",
 					"title": "Data Engineer Intern",
 					"city": "Little Rock, AR",
 					"country_code": "US",
@@ -7706,7 +7651,7 @@
 				},
 				{
 					"slug": "manufacturing-engineering-intern-182d7047",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "Manufacturing Engineering Intern",
 					"city": "Newark, DE",
 					"country_code": "US",
@@ -7717,7 +7662,7 @@
 				},
 				{
 					"slug": "manufacturing-engineering-intern-4c4978a7",
-					"company": "10Bloom Energy",
+					"company": "Bloom Energy",
 					"title": "Manufacturing Engineering Intern",
 					"city": "Newark, DE",
 					"country_code": "US",
@@ -7827,7 +7772,7 @@
 				},
 				{
 					"slug": "hardware-design-verification-intern-bs-summer-2027-5e54262c",
-					"company": "3MSI - (Marvell Semiconductor Inc.) US",
+					"company": "Marvell",
 					"title": "Hardware & Design Verification Intern, BS - Summer 2027",
 					"city": "Santa Clara, CA",
 					"country_code": "US",
@@ -7838,7 +7783,7 @@
 				},
 				{
 					"slug": "corporate-philanthropy-intern-bachelor-s-summer-2027-bc052da8",
-					"company": "3MSI - (Marvell Semiconductor Inc.) US",
+					"company": "Marvell",
 					"title": "Corporate Philanthropy Intern, Bachelor's - Summer 2027",
 					"city": "Santa Clara, CA",
 					"country_code": "US",
@@ -7926,7 +7871,7 @@
 				},
 				{
 					"slug": "pharmacy-intern-grad-beb759ea",
-					"company": "9CVS Pharmacy, Inc.",
+					"company": "CVS Health",
 					"title": "Pharmacy Intern - Grad",
 					"city": "Fairfax, VA",
 					"country_code": "US",
@@ -7948,7 +7893,7 @@
 				},
 				{
 					"slug": "foreign-pharmacy-grad-international-pharmacy-intern-3150c7c2",
-					"company": "9CVS Pharmacy, Inc.",
+					"company": "CVS Health",
 					"title": "Foreign Pharmacy Grad - International Pharmacy Intern",
 					"city": "Hanover, PA",
 					"country_code": "US",
@@ -8212,7 +8157,7 @@
 				},
 				{
 					"slug": "valeo-production-systems-engineering-intern-trainee-83949172",
-					"company": "US0VALEO NORTH AMERICA",
+					"company": "Valeo",
 					"title": "Valeo Production Systems Engineering Intern/Trainee",
 					"city": "Greensburg, IN",
 					"country_code": "US",
@@ -9752,7 +9697,7 @@
 				},
 				{
 					"slug": "digital-technology-intern-summer-5f1302a8",
-					"company": "C0Carrier Corporation",
+					"company": "Carrier",
 					"title": "Digital Technology Intern - Summer",
 					"city": "Palm Beach Gardens, FL",
 					"country_code": "US",
@@ -9895,7 +9840,7 @@
 				},
 				{
 					"slug": "logistics-intern-spring-bd95bac6",
-					"company": "C0Carrier Corporation",
+					"company": "Carrier",
 					"title": "Logistics Intern - Spring",
 					"city": "Charlotte, NC",
 					"country_code": "US",
@@ -10170,7 +10115,7 @@
 				},
 				{
 					"slug": "t-united-states-of-america-data-and-analytics-intern-r26-845-774b5293",
-					"company": "1410Arch Europe Insurance Services Ltd",
+					"company": "Arch Capital Group",
 					"title": "Data and Analytics Intern",
 					"city": "Farmington",
 					"country_code": "US",
@@ -11014,9 +10959,124 @@
 					"salary": null,
 					"posted": "2026-12-02",
 					"category": "hardware-engineering"
+				},
+				{
+					"slug": "r-d-analytical-intern-spring-semester-f4b12926",
+					"company": "Carlisle Companies",
+					"title": "R&D Analytical Intern (Spring Semester)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "other"
+				},
+				{
+					"slug": "electrical-engineering-substation-intern-summer-2027-b55a1720",
+					"company": "WSP",
+					"title": "Electrical Engineering (Substation) Intern - Summer 2027",
+					"city": "Hailey, ID",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "student-internship-environmental-sciences-587f2557",
+					"company": "Olsson",
+					"title": "Student Internship - Environmental Sciences",
+					"city": "Denver, CO",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$22.75 – $26.50",
+					"posted": "2026-12-02",
+					"category": "other"
+				},
+				{
+					"slug": "customer-retention-intern-b04230af",
+					"company": "IGEL Technology",
+					"title": "Customer Retention Intern",
+					"city": "Fort Lauderdale, FL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "other"
+				},
+				{
+					"slug": "m-a-consulting-intern-hybrid-in-chicago-f2514271",
+					"company": "Resultant",
+					"title": "M&A Consulting Intern - (Hybrid in Chicago)",
+					"city": "Chicago, IL",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-02",
+					"category": "finance"
 				}
 			],
 			"closed": [
+				{
+					"slug": "niq-early-career-program-internship-intern-analyst-cs-2cf781a7",
+					"company": "GfK Bulgaria, Market Research Institute EOOD",
+					"title": "NIQ Early Career Program: Internship – Intern Analyst CS",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "people-culture-internship-4e5ea53b",
+					"company": "AccorHotel",
+					"title": "People & Culture Internship",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "stagiair-maatschappelijke-betrokkenheid-hbo-wo-meewerkstage-ac1a3a38",
+					"company": "Vattenfall",
+					"title": "Stagiair Maatschappelijke Betrokkenheid HBO/WO – Meewerkstage",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "support-specialist-internship-sap-authorization-management-fb92f714",
+					"company": "Delta Electronics",
+					"title": "Support Specialist Internship - SAP Authorization Management",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "software-engineering",
+					"closed_at": "2026-12-06"
+				},
+				{
+					"slug": "events-marketing-sales-stagiair-d545f78b",
+					"company": "AccorHotel",
+					"title": "Events, Marketing & Sales Stagiair",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "€750",
+					"posted": "2026-12-03",
+					"category": "other",
+					"closed_at": "2026-12-06"
+				},
 				{
 					"slug": "maapet-medical-assistant-intern-88b9f3f0",
 					"company": "Ascension",
