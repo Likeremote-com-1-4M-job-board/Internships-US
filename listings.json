@@ -1,20 +1,251 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-06T20:28:07.684Z",
-		"hash": "ae3366199c5c30828fa439b5a8742fd2c6dd530b4e402d4b267e93617815e225",
-		"open_total": 12754,
+		"generated_at": "2026-12-07T08:02:09.373Z",
+		"hash": "d27ca6466ced456d822e83dc8888358c8ac797ed325c5364dbb55e31f49dfebe",
+		"open_total": 12587,
 		"regions": {
 			"us": {
-				"feed_count": 12754,
+				"feed_count": 12587,
 				"listed": 1000,
-				"closed": 217
+				"closed": 232
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "counseling-intern-the-centers-10d2967f",
+					"company": "The Centers",
+					"title": "Counseling Intern",
+					"city": "Cleveland, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "property-casualty-intern-hilbgroup-bb59e76f",
+					"company": "Hilbgroup",
+					"title": "Property & Casualty Intern",
+					"city": "Louisville, KY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "co-op-embedded-software-engineer-jun-dec-2027-rockwell-automation-004e1474",
+					"company": "Rockwell Automation",
+					"title": "Co-op, Embedded Software Engineer (Jun - Dec 2027)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "gpu-compiler-engineering-intern-620-intel-israel-74-limited-78f2ba5b",
+					"company": "620 Intel Israel (74) Limited",
+					"title": "GPU Compiler Engineering Intern",
+					"city": "Hillsboro, OR",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "cedar-rapids-internship-schimberg-co-8ddf69b5",
+					"company": "Schimberg Co.",
+					"title": "Cedar Rapids Internship",
+					"city": "Cedar Rapids, IA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "finance-systems-intern-summer-2027-abb-0e9cc8dc",
+					"company": "Abb",
+					"title": "Finance Systems Intern- Summer 2027",
+					"city": "Fort Smith, AR",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "finance"
+				},
+				{
+					"slug": "pharmacy-intern-cvs-health-ef9dee73",
+					"company": "CVS Health",
+					"title": "Pharmacy Intern",
+					"city": "SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "pharmacy-intern-cvs-health-4cbf3e74",
+					"company": "CVS Health",
+					"title": "Pharmacy Intern",
+					"city": "Sumter, SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "pharmacy-intern-cvs-health-c9ebb38c",
+					"company": "CVS Health",
+					"title": "Pharmacy Intern",
+					"city": "SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "pharmacy-intern-cvs-health-038a4dd2",
+					"company": "CVS Health",
+					"title": "Pharmacy Intern",
+					"city": "SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "pharmacy-intern-cvs-health-c5e7fc96",
+					"company": "CVS Health",
+					"title": "Pharmacy Intern",
+					"city": "Fort Mill, SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "pharmacy-intern-cvs-health-2c86fe3f",
+					"company": "CVS Health",
+					"title": "Pharmacy Intern",
+					"city": "Rock Hill, SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "pharmacy-intern-cvs-health-963a66a3",
+					"company": "CVS Health",
+					"title": "Pharmacy Intern",
+					"city": "SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "strategy-operations-working-student-clera-f67a37bf",
+					"company": "Clera",
+					"title": "Strategy & Operations Working Student",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "strategic-operations-intern-clera-03150519",
+					"company": "Clera",
+					"title": "Strategic Operations Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "operations"
+				},
+				{
+					"slug": "operations-intern-clera-588b8f0d",
+					"company": "Clera",
+					"title": "Operations Intern",
+					"city": "Salt Lake City, UT",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "operations"
+				},
+				{
+					"slug": "intern-electrical-engineering-2db3d600",
+					"company": "RA Canada Ltd. (CAN)",
+					"title": "Intern, Electrical Engineering",
+					"city": "Chelmsford, MA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "summer-2027-mba-internship-insurance-services-f5d22f17",
+					"company": "Humana Inc.",
+					"title": "Summer 2027 MBA Internship – Insurance Services",
+					"city": "Louisville, KY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "finance"
+				},
+				{
+					"slug": "summer-2027-mba-internship-enterprise-growth-bb248a34",
+					"company": "Humana Inc.",
+					"title": "Summer 2027 MBA Internship – Enterprise Growth",
+					"city": "Louisville, KY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "027-mba-internship-primary-care-clinical-innovation-r-431364-c5f9963c",
+					"company": "Humana Inc.",
+					"title": "Summer 2027 MBA Internship – Primary Care & Clinical Innovation",
+					"city": "Louisville, KY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
+				{
+					"slug": "summer-2027-mba-internship-strategy-and-operations-r-431370-fb5d2052",
+					"company": "Humana Inc.",
+					"title": "Summer 2027 MBA Internship – Strategy and Operations",
+					"city": "Louisville, KY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-06",
+					"category": "other"
+				},
 				{
 					"slug": "intern-technical-msp-kraft-kennedy-e18a75df",
 					"company": "Kraft & Kennedy",
@@ -133,6 +364,17 @@
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": "$32 – $34",
+					"posted": "2026-12-05",
+					"category": "other"
+				},
+				{
+					"slug": "next-gen-systems-intern-summer-2027-onsite-rtx-6eba2c4f",
+					"company": "RTX",
+					"title": "Next Gen Systems - Intern Summer 2027 - Onsite",
+					"city": "IA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
 					"posted": "2026-12-05",
 					"category": "other"
 				},
@@ -3338,17 +3580,6 @@
 					"category": "hardware-engineering"
 				},
 				{
-					"slug": "human-resources-intern-global-university-relations-summer-e0ac9dad",
-					"company": "GF USLLC",
-					"title": "Human Resources Intern, Global University Relations (Summer 2027)",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
-				},
-				{
 					"slug": "us-accredited-foreign-graduate-intern-3b38782c",
 					"company": "CVS Health",
 					"title": "US Accredited Foreign Graduate Intern",
@@ -3402,28 +3633,6 @@
 					"salary": null,
 					"posted": "2026-12-04",
 					"category": "marketing"
-				},
-				{
-					"slug": "strategic-provider-partnerships-undergraduate-summer-intern-8d271126",
-					"company": "Centene Management Company LLC",
-					"title": "Strategic Provider Partnerships Undergraduate Summer Intern",
-					"city": "MO",
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
-				},
-				{
-					"slug": "business-operations-process-improvement-undergraduate-summer-2126465e",
-					"company": "Centene Management Company LLC",
-					"title": "Business Operations & Process Improvement Undergraduate Summer Intern",
-					"city": "MO",
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "operations"
 				},
 				{
 					"slug": "2027-summer-intern-ai-acceleration-engineering-2527403c",
@@ -3540,17 +3749,6 @@
 					"company": "Trane Technologies",
 					"title": "Trane Technical Co-op Student",
 					"city": "Carrollton, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
-				},
-				{
-					"slug": "engineering-co-op-6f1be0a5",
-					"company": "Trane Technologies",
-					"title": "Engineering Co-Op",
-					"city": "Tyler, TX",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -3732,17 +3930,6 @@
 					"salary": null,
 					"posted": "2026-12-04",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "intern-financial-analytics-technology-722ba211",
-					"company": "LabCorp",
-					"title": "Intern – Financial Analytics & Technology",
-					"city": "Durham, NC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
 				},
 				{
 					"slug": "intern-lab-b75914ca",
@@ -4007,17 +4194,6 @@
 					"salary": "16.75 – 18.50 / hour",
 					"posted": "2026-12-04",
 					"category": "operations"
-				},
-				{
-					"slug": "computer-engineering-intern-spring-2027-de7132e8",
-					"company": "Parsons Technical Services, Inc.",
-					"title": "Computer Engineering - Intern (Spring 2027)",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "other"
 				},
 				{
 					"slug": "data-science-intern-summer-2027-b9410529",
@@ -4570,17 +4746,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "operations-management-leadership-program-internship-03b54951",
-					"company": "GE Healthcare",
-					"title": "Operations Management Leadership Program - Internship",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "operations"
-				},
-				{
 					"slug": "intern-accounting-operations-41635b34",
 					"company": "Bread Financial Payments, Inc",
 					"title": "Intern - Accounting Operations",
@@ -4713,17 +4878,6 @@
 					"category": "operations"
 				},
 				{
-					"slug": "summer-2027-intern-software-engineer-ii-602064b6",
-					"company": "Walmart",
-					"title": "Summer 2027 Intern:: Software Engineer II",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "2027-corporate-intern-risk-bsa-aml-06eb6349",
 					"company": "Associatedbank",
 					"title": "2027 Corporate Intern - Risk (BSA/AML)",
@@ -4821,17 +4975,6 @@
 					"salary": null,
 					"posted": "2026-12-04",
 					"category": "other"
-				},
-				{
-					"slug": "erations-management-leadership-program-internship-r4046211-1-bda246c6",
-					"company": "GE Medical Systems Polska Sp. z o.o.",
-					"title": "Operations Management Leadership Program - Internship",
-					"city": "Waukesha, WI",
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-04",
-					"category": "operations"
 				},
 				{
 					"slug": "atlanta-ga-spring-2027-master-s-level-paid-internship-jr3409-95e8fcf3",
@@ -6638,17 +6781,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "medical-management-program-portfolio-management-3fb0bcc7",
-					"company": "Centene Management Company LLC",
-					"title": "Medical Management Program & Portfolio Management Undergraduate Summer Intern",
-					"city": "MO",
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "other"
-				},
-				{
 					"slug": "internship-uncertainty-quantification-and-risk-analysis-for-412260f6",
 					"company": "KLA Corporation",
 					"title": "Internship: Uncertainty Quantification and Risk Analysis for CFD Models",
@@ -7637,17 +7769,6 @@
 					"salary": null,
 					"posted": "2026-12-03",
 					"category": "other"
-				},
-				{
-					"slug": "mechanical-engineering-intern-68d96bd7",
-					"company": "FCS Curtiss Wright Flow Control Service LLC",
-					"title": "Mechanical Engineering Intern",
-					"city": "East Farmingdale, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "manufacturing-engineering-intern-182d7047",
@@ -9113,32 +9234,10 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "2027-spring-mechanical-design-engineer-co-op-sunnyvale-ca-fcbf123f",
-					"company": "Northrop Grumman",
-					"title": "2027 Spring Mechanical Design Engineer Co-op - Sunnyvale CA",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "hardware-engineering"
-				},
-				{
 					"slug": "internship-civil-engineering-airports-part-time-bc258d8b",
 					"company": "AVCON, INC.",
 					"title": "Internship - Civil Engineering, Airports (Part Time)",
 					"city": "Melbourne, FL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "other"
-				},
-				{
-					"slug": "2027-network-automation-intern-02b63f61",
-					"company": "Northrop Grumman",
-					"title": "2027 Network Automation Intern",
-					"city": null,
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -9982,17 +10081,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "b-usa-ca-pleasanton-workday-intern-cohort-2026-us-jr-0109200-33ba78d0",
-					"company": "Workday",
-					"title": "Workday Intern Cohort 2026 (US)",
-					"city": "Pleasanton, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "other"
-				},
-				{
 					"slug": "fornia-us-hardware-engineer-i-intern-united-states-2024535-1-53ededa5",
 					"company": "Cisco",
 					"title": "Hardware Engineer I (Intern) - United States",
@@ -10140,17 +10228,6 @@
 					"company": "(MYS) Ecolab International Sdn. Bhd.",
 					"title": "Mining Engineering Technical Sales Intern",
 					"city": "Blacksburg, VA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-03",
-					"category": "other"
-				},
-				{
-					"slug": "us-oh-engineering-intern-columbus-oh-and-nearby-areas-r18719-01a07e2d",
-					"company": "Public Service Co. of OK",
-					"title": "Engineering Intern – Columbus, OH and nearby areas",
-					"city": "Columbus, OH",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -10937,86 +11014,189 @@
 					"salary": "$20.91 – $56.97",
 					"posted": "2026-12-02",
 					"category": "hardware-engineering"
-				},
+				}
+			],
+			"closed": [
 				{
-					"slug": "class-of-2028-financial-sponsors-group-investment-banking-ff7aa149",
-					"company": "D.A. Davidson",
-					"title": "Class of 2028 Financial Sponsors Group, Investment Banking - Summer Analyst",
+					"slug": "human-resources-intern-global-university-relations-summer-e0ac9dad",
+					"company": "GF USLLC",
+					"title": "Human Resources Intern, Global University Relations (Summer 2027)",
 					"city": "New York City, NY",
 					"country_code": "US",
 					"work_mode": "On-site",
-					"salary": "$72,384 / year",
-					"posted": "2026-12-02",
-					"category": "finance"
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "other",
+					"closed_at": "2026-12-07"
 				},
 				{
-					"slug": "electrical-engineering-substation-intern-spring-summer-2027-c0c96480",
-					"company": "WSP",
-					"title": "Electrical Engineering (Substation) Intern - Spring/Summer 2027",
-					"city": "Hailey, ID",
+					"slug": "strategic-provider-partnerships-undergraduate-summer-intern-8d271126",
+					"company": "Centene Management Company LLC",
+					"title": "Strategic Provider Partnerships Undergraduate Summer Intern",
+					"city": "MO",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "other",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "business-operations-process-improvement-undergraduate-summer-2126465e",
+					"company": "Centene Management Company LLC",
+					"title": "Business Operations & Process Improvement Undergraduate Summer Intern",
+					"city": "MO",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "operations",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "engineering-co-op-6f1be0a5",
+					"company": "Trane Technologies",
+					"title": "Engineering Co-Op",
+					"city": "Tyler, TX",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-02",
-					"category": "hardware-engineering"
+					"posted": "2026-12-04",
+					"category": "other",
+					"closed_at": "2026-12-07"
 				},
 				{
-					"slug": "r-d-analytical-intern-spring-semester-f4b12926",
-					"company": "Carlisle Companies",
-					"title": "R&D Analytical Intern (Spring Semester)",
+					"slug": "intern-financial-analytics-technology-722ba211",
+					"company": "LabCorp",
+					"title": "Intern – Financial Analytics & Technology",
+					"city": "Durham, NC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "other",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "computer-engineering-intern-spring-2027-de7132e8",
+					"company": "Parsons Technical Services, Inc.",
+					"title": "Computer Engineering - Intern (Spring 2027)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "other",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "operations-management-leadership-program-internship-03b54951",
+					"company": "GE Healthcare",
+					"title": "Operations Management Leadership Program - Internship",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "operations",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "summer-2027-intern-software-engineer-ii-602064b6",
+					"company": "Walmart",
+					"title": "Summer 2027 Intern:: Software Engineer II",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "software-engineering",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "erations-management-leadership-program-internship-r4046211-1-bda246c6",
+					"company": "GE Medical Systems Polska Sp. z o.o.",
+					"title": "Operations Management Leadership Program - Internship",
+					"city": "Waukesha, WI",
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-04",
+					"category": "operations",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "medical-management-program-portfolio-management-3fb0bcc7",
+					"company": "Centene Management Company LLC",
+					"title": "Medical Management Program & Portfolio Management Undergraduate Summer Intern",
+					"city": "MO",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "other",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "mechanical-engineering-intern-68d96bd7",
+					"company": "FCS Curtiss Wright Flow Control Service LLC",
+					"title": "Mechanical Engineering Intern",
+					"city": "East Farmingdale, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-03",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-07"
+				},
+				{
+					"slug": "2027-spring-mechanical-design-engineer-co-op-sunnyvale-ca-fcbf123f",
+					"company": "Northrop Grumman",
+					"title": "2027 Spring Mechanical Design Engineer Co-op - Sunnyvale CA",
 					"city": null,
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-02",
-					"category": "other"
+					"posted": "2026-12-03",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-07"
 				},
 				{
-					"slug": "electrical-engineering-substation-intern-summer-2027-b55a1720",
-					"company": "WSP",
-					"title": "Electrical Engineering (Substation) Intern - Summer 2027",
-					"city": "Hailey, ID",
+					"slug": "2027-network-automation-intern-02b63f61",
+					"company": "Northrop Grumman",
+					"title": "2027 Network Automation Intern",
+					"city": null,
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-02",
-					"category": "hardware-engineering"
+					"posted": "2026-12-03",
+					"category": "other",
+					"closed_at": "2026-12-07"
 				},
 				{
-					"slug": "student-internship-environmental-sciences-587f2557",
-					"company": "Olsson",
-					"title": "Student Internship - Environmental Sciences",
-					"city": "Denver, CO",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$22.75 – $26.50",
-					"posted": "2026-12-02",
-					"category": "other"
-				},
-				{
-					"slug": "customer-retention-intern-b04230af",
-					"company": "IGEL Technology",
-					"title": "Customer Retention Intern",
-					"city": "Fort Lauderdale, FL",
+					"slug": "b-usa-ca-pleasanton-workday-intern-cohort-2026-us-jr-0109200-33ba78d0",
+					"company": "Workday",
+					"title": "Workday Intern Cohort 2026 (US)",
+					"city": "Pleasanton, CA",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-02",
-					"category": "other"
+					"posted": "2026-12-03",
+					"category": "other",
+					"closed_at": "2026-12-07"
 				},
 				{
-					"slug": "m-a-consulting-intern-hybrid-in-chicago-f2514271",
-					"company": "Resultant",
-					"title": "M&A Consulting Intern - (Hybrid in Chicago)",
-					"city": "Chicago, IL",
+					"slug": "us-oh-engineering-intern-columbus-oh-and-nearby-areas-r18719-01a07e2d",
+					"company": "Public Service Co. of OK",
+					"title": "Engineering Intern – Columbus, OH and nearby areas",
+					"city": "Columbus, OH",
 					"country_code": "US",
-					"work_mode": "Hybrid",
+					"work_mode": "On-site",
 					"salary": null,
-					"posted": "2026-12-02",
-					"category": "finance"
-				}
-			],
-			"closed": [
+					"posted": "2026-12-03",
+					"category": "other",
+					"closed_at": "2026-12-07"
+				},
 				{
 					"slug": "niq-early-career-program-internship-intern-analyst-cs-2cf781a7",
 					"company": "GfK Bulgaria, Market Research Institute EOOD",

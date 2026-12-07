@@ -4,13 +4,15 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-87 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+88 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Seven Research** | 🆕 Machine Learning Engineer - Summer Intern | 🇺🇸 New York City, NY | $200k–300k | On-site | Dec 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/machine-learning-engineer-summer-intern-seven-research-f137cecd?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Rockwell<br>Automation** | 🆕 Co-op, Embedded Software Engineer (Jun - Dec 2027) | 🇺🇸 United States | — | Hybrid | Dec 6 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/co-op-embedded-software-engineer-jun-dec-2027-rockwell-automation-004e1474?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **620 Intel Israel<br>(74) Limited** | 🆕 GPU Compiler Engineering Intern | 🇺🇸 Hillsboro, OR | — | Hybrid | Dec 6 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/gpu-compiler-engineering-intern-620-intel-israel-74-limited-78f2ba5b?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Seven Research** | Machine Learning Engineer - Summer Intern | 🇺🇸 New York City, NY | $200k–300k | On-site | Dec 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/machine-learning-engineer-summer-intern-seven-research-f137cecd?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Tactile Medical** | Salesforce Software Engineer Intern | 🇺🇸 Minneapolis, MN | $24 | Hybrid | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/salesforce-software-engineer-intern-b32c0f43?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Lux Aeterna** | Summer Internship - Software Engineering Intern, Ground &amp; Operations | 🇺🇸 Denver, CO | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-internship-software-engineering-intern-ground-f27268d9?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **DLH** | AI &amp; Technology Support Intern (Job 1552) | 🇺🇸 Remote | $25–38 | Remote | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-technology-support-intern-job-1552-9dc68c19?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
@@ -44,7 +46,7 @@
 | **Amazon** | Software Engineering Intern | 🇺🇸 San Francisco, CA | $126k | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineering-intern-c1e3ee6a?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Rescale** | Intern - Software Engineer, AI | 🇺🇸 Remote | $48.45 | Remote | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-software-engineer-ai-160a7bc0?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Rescale** | Intern - Agentic AI Solutions | 🇺🇸 Remote | $41.73/hr | Remote | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-agentic-ai-solutions-9cdeeed2?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **Walmart** | Summer 2027 Intern:: Software Engineer II | 🇺🇸 Remote | — | Remote | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-intern-software-engineer-ii-602064b6?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Walmart** | Summer 2027 Intern:: Software Engineer II | 🇺🇸 Remote | — | Remote | Dec 4 | 🔒 |
 | **Sourcebooks** | Summer Intern - IT Support | 🇺🇸 Naperville, IL | $17 | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-intern-it-support-610a8145?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Pacific Defense** | Software Engineering Intern- Mukilteo, WA | 🇺🇸 Mukilteo, WA | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineering-intern-mukilteo-wa-d9b41277?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Clarity Partners<br>LLC** | Salesforce Business Analyst Internship | 🇺🇸 Chicago, IL | — | On-site | Dec 3 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/salesforce-business-analyst-internship-d1b1239d?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |

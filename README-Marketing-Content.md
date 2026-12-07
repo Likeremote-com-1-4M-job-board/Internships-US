@@ -10,7 +10,7 @@
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Clera** | 🆕 Working Student Content &amp; Brand | 🇺🇸 Orlando, FL | — | Remote | Dec 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-content-brand-clera-05b704ef?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Clera** | Working Student Content &amp; Brand | 🇺🇸 Orlando, FL | — | Remote | Dec 5 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/working-student-content-brand-clera-05b704ef?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Xometry** | Marketing Analytics Intern | 🇺🇸 North Bethesda, MD | $20 | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-analytics-intern-28172562?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **BPCM** | Spring Internship, Influencer &amp; Celebrity Relations | 🇺🇸 West Hollywood, CA | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/spring-internship-influencer-celebrity-relations-07c92f0a?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Stellantis** | 2027 Information &amp; Communication Technology (ICT) Summer Internship | 🇺🇸 Auburn Hills, MI | — | On-site | Dec 4 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-information-communication-technology-ict-summer-df57c341?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
