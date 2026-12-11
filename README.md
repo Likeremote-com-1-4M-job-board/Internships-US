@@ -1420,7 +1420,7 @@ Often yes, but it depends on your visa and the employer. Many students on an F-1
 - [Closed internship](https://github.com/Likeremote-com-1-4M-job-board/Internships-US/issues/new?template=closed-internship.yml)
 - [Wrong data](https://github.com/Likeremote-com-1-4M-job-board/Internships-US/issues/new?template=wrong-data.yml)
 
-A maintainer who approves an issue only records the link for us. It does not edit a row: this list is rebuilt from the likeremote.com board every 6 hours, so a role shows up here once the board has it.
+We read every issue. An issue does not edit a row: this list is rebuilt from the likeremote.com board every 6 hours, so a role shows up here once the board has it.
 
 ---
 
