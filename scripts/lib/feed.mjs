@@ -57,20 +57,37 @@ export function parseFeed(body, region) {
 	return { region, generated_at: String(body.generated_at), count, jobs };
 }
 
-/** Download (or, with `dir`, read from disk) one region's feed. */
-export async function loadFeed(region, { base = FEED_BASE, dir, fetchImpl = fetch, retries = 3 }) {
+/**
+ * Waits between tries, in ms: about 2½ minutes in all. The site answers 503 when its database is busy for
+ * a minute (2026-12-04 and 2026-12-11: the 3-second read limit hit, health checks too); three tries over
+ * 6 seconds gave up inside that minute and turned the run red.
+ */
+export const RETRY_WAITS_MS = [5_000, 15_000, 30_000, 45_000, 60_000];
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * Download (or, with `dir`, read from disk) one region's feed. A 5xx, a 429, a timeout or a network error is
+ * tried again; any other answer (404, a broken file) fails at once. The last failure still throws: a red run
+ * is how the owner hears of it.
+ */
+export async function loadFeed(region, { base = FEED_BASE, dir, fetchImpl = fetch, waits = RETRY_WAITS_MS, wait = sleep, log = console.log }) {
 	if (dir) return parseFeed(JSON.parse(await readFile(join(dir, `internships-${region}.json`), "utf8")), region);
 	const url = `${base}internships-${region}.json`;
-	let last;
-	for (let attempt = 1; attempt <= retries; attempt++) {
+	for (let attempt = 0; ; attempt++) {
+		let res;
 		try {
-			const res = await fetchImpl(url, { headers: { accept: "application/json", "user-agent": "likeremote-github-lists" }, signal: AbortSignal.timeout(30_000) });
-			if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
-			return parseFeed(JSON.parse(await res.text()), region);
+			res = await fetchImpl(url, { headers: { accept: "application/json", "user-agent": "likeremote-github-lists" }, signal: AbortSignal.timeout(30_000) });
 		} catch (err) {
-			last = err;
-			if (attempt < retries) await new Promise((r) => setTimeout(r, 2000 * attempt));
+			if (attempt >= waits.length) throw err;
+			log(`${url}: ${err?.message ?? err}; trying again in ${waits[attempt] / 1000}s`);
+			await wait(waits[attempt]);
+			continue;
 		}
+		if (res.ok) return parseFeed(JSON.parse(await res.text()), region);
+		const passing = res.status >= 500 || res.status === 429;
+		if (!passing || attempt >= waits.length) throw new Error(`${url}: HTTP ${res.status}`);
+		log(`${url}: HTTP ${res.status}; trying again in ${waits[attempt] / 1000}s`);
+		await wait(waits[attempt]);
 	}
-	throw last;
 }
