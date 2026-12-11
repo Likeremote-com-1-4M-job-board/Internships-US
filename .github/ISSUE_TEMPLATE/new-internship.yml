@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks. Nothing here edits the table: the list is rebuilt from likeremote.com every 6 hours. An approved link goes to the board's queue, and the role shows up once the board has it.
+        Thanks. Nothing here edits the table: the list is rebuilt from likeremote.com every 6 hours. We read every issue, and the role shows up here once the likeremote.com board has it.
   - type: input
     id: link
     attributes:
