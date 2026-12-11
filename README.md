@@ -1,6 +1,6 @@
 <h2 align="center"><a href="https://likeremote.com/internships?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-us"><img src="assets/likeremote.svg" alt="" width="56" height="56" align="absmiddle"> Likeremote</a></h2>
 
-<h1 align="center">Find your next internship</h1>
+<h1 align="center">Find your next internship anywhere in the US</h1>
 
 <p align="center"><a href="https://chromewebstore.google.com/detail/mafigepobbpcbplggdjcjeabpjafcnig?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=internships-us"><img src="assets/chrome-web-store.png" alt="Available in the Chrome Web Store" width="248" height="75"></a></p>
 
@@ -23,7 +23,7 @@
 
 [![open internships](https://img.shields.io/badge/open_internships-12%2C687-1d5a91)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-us) [![updated](https://img.shields.io/github/last-commit/Likeremote-com-1-4M-job-board/Internships-US?label=updated&color=1f7a3a)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-us) [![stars](https://img.shields.io/github/stars/Likeremote-com-1-4M-job-board/Internships-US?label=stars&color=2b3b48)](https://likeremote.com/internships?utm_source=github&utm_medium=readme&utm_campaign=internships-us)
 
-Every US internship we find in 1.4M live jobs, in every industry, newest first. This list updates by itself every 6 hours.
+Every internship anywhere in the US, from New York, San Francisco, Seattle, Austin, Boston and Chicago to fully remote: paid internships, co-ops and student jobs in software engineering, data science, finance, marketing, hardware, design and every other industry. We find them in 1.4M live jobs, list the newest first, and this list updates by itself every 6 hours.
 
 Press **Apply** to open the job on likeremote.com. In Europe? See [Internships-Europe](https://github.com/Likeremote-com-1-4M-job-board/Internships-Europe).
 
