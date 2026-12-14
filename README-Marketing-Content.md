@@ -4,12 +4,16 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 **Marketing & Content** · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-49 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+52 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Basspro** | 🆕 Merchandising Intern-Fishing | 🇺🇸 Springfield, MO | — | On-site | Dec 13 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/merchandising-intern-fishing-basspro-e7323549?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Connelly Partners** | 🆕 Brand Intern | 🇺🇸 Boston, MA | $15/hr | Hybrid | Dec 13 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/brand-intern-connelly-partners-9a7881be?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Connelly Partners** | 🆕 Copywriter Intern | 🇺🇸 Boston, MA | $15/hr | Hybrid | Dec 13 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/copywriter-intern-connelly-partners-2cc59552?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Connelly Partners** | 🆕 Media Planning &amp; Buying Intern | 🇺🇸 Boston, MA | $15/hr | On-site | Dec 13 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/media-planning-buying-intern-connelly-partners-32d60307?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Encore Global** | Event Coordinator Intern - HARGROVE - February - May 2027 | 🇺🇸 Lanham, MD | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/event-coordinator-intern-hargrove-february-may-2027-encore-global-3d3075eb?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Benzinga** | Advertising Content Intern | 🇺🇸 Detroit, MI | — | Remote | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/advertising-content-intern-benzinga-8128052e?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Varmoda** | Marketing Intern | 🇺🇸 McLean, VA | — | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-intern-varmoda-434901c6?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
@@ -58,7 +62,6 @@
 | **Whitney Museum of<br>American Art** | &amp;#91;Summer 2027&amp;#93; Communications Internship | 🇺🇸 New York City, NY | $6.5k | On-site | Dec 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/91-summer-2027-93-communications-internship-whitney-museum-of-american-art-fb64715d?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Whitney Museum of<br>American Art** | &amp;#91;Summer 2027&amp;#93; Marketing Internship | 🇺🇸 New York City, NY | $6.5k | On-site | Dec 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/91-summer-2027-93-marketing-internship-whitney-museum-of-american-art-945c430b?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Whitney Museum of<br>American Art** | &amp;#91;Summer 2027&amp;#93; Membership &amp; Marketing Internship | 🇺🇸 New York City, NY | $6.5k | On-site | Dec 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/91-summer-2027-93-membership-marketing-internship-whitney-museum-of-american-art-443063df?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **Whitney Museum of<br>American Art** | &amp;#91;Summer 2027&amp;#93; Digital Content Internship | 🇺🇸 New York City, NY | $6.5k | On-site | Dec 9 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/91-summer-2027-93-digital-content-internship-whitney-museum-of-american-art-bef030f1?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **BOYS &amp; GIRLS CLUBS<br>OF SCOTTSDALE INC** | Marketing Intern | 🇺🇸 Scottsdale, AZ | — | On-site | Dec 9 | 🔒 |
 | **NBCUniversal** | NBC Local Production, Editorial, and Marketing News Internships – Summer 2027 | 🇺🇸 Miami, FL | $19 | On-site | Dec 4 | 🔒 |
 | **NBCUniversal** | NBC Local Production, Editorial, and Marketing News Internships – Summer 2027 | 🇺🇸 New York City, NY | $19–20 | On-site | Dec 4 | 🔒 |

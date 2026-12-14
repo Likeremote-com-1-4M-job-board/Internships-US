@@ -1,20 +1,174 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-13T21:42:42.089Z",
-		"hash": "5e1a8c0209d286d2a756983db7ad00af6fbcba6fa22684d9c3a20800d50fe86b",
-		"open_total": 12385,
+		"generated_at": "2026-12-14T14:12:03.459Z",
+		"hash": "b9cf6d353d3a8e0b3132c3aba3db01380d6cd6fe50a980c8203e0840a811a024",
+		"open_total": 12168,
 		"regions": {
 			"us": {
-				"feed_count": 12385,
+				"feed_count": 12168,
 				"listed": 1000,
-				"closed": 360
+				"closed": 370
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "branch-operations-intern-republic-finance-b639d9a5",
+					"company": "Republic Finance",
+					"title": "Branch Operations Intern",
+					"city": "Vicksburg, MS",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$15",
+					"posted": "2026-12-13",
+					"category": "operations"
+				},
+				{
+					"slug": "r-2026111550-industrial-organizational-psychology-intern-rodriguez-services-0424743e",
+					"company": "Rodriguez Services",
+					"title": "R-2026111550 Industrial/Organizational Psychology Intern - Human Capital",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "spring-2027-for-credit-warehouse-logistics-intern-genesis-global-group-e37c3481",
+					"company": "Genesis Global Group",
+					"title": "Spring 2027 For-Credit Warehouse Logistics Intern",
+					"city": "Hamilton Township, NJ",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "finance"
+				},
+				{
+					"slug": "sales-intern-remote-bold-magazine-7fe5c6db",
+					"company": "BOLD Magazine",
+					"title": "Sales Intern (Remote)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "pharmacist-student-intern-wellstar-health-system-inc-7a3b0c5d",
+					"company": "Wellstar Health System, Inc.",
+					"title": "Pharmacist Student Intern",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "merchandising-intern-fishing-basspro-e7323549",
+					"company": "Basspro",
+					"title": "Merchandising Intern-Fishing",
+					"city": "Springfield, MO",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "marketing"
+				},
+				{
+					"slug": "brand-intern-connelly-partners-9a7881be",
+					"company": "Connelly Partners",
+					"title": "Brand Intern",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$15 / hour",
+					"posted": "2026-12-13",
+					"category": "marketing"
+				},
+				{
+					"slug": "data-analytics-intern-connelly-partners-f8f0bfc9",
+					"company": "Connelly Partners",
+					"title": "Data & Analytics Intern",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$15 / hour",
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "new-business-intern-connelly-partners-3ea56bca",
+					"company": "Connelly Partners",
+					"title": "New Business Intern",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$15 / hour",
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "copywriter-intern-connelly-partners-2cc59552",
+					"company": "Connelly Partners",
+					"title": "Copywriter Intern",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$15 / hour",
+					"posted": "2026-12-13",
+					"category": "marketing"
+				},
+				{
+					"slug": "media-planning-buying-intern-connelly-partners-32d60307",
+					"company": "Connelly Partners",
+					"title": "Media Planning & Buying Intern",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$15 / hour",
+					"posted": "2026-12-13",
+					"category": "marketing"
+				},
+				{
+					"slug": "strategy-operations-working-student-clera-d34c380f",
+					"company": "Clera",
+					"title": "Strategy & Operations Working Student",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "other"
+				},
+				{
+					"slug": "strategic-operations-intern-clera-4ee577b2",
+					"company": "Clera",
+					"title": "Strategic Operations Intern",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "operations"
+				},
+				{
+					"slug": "2027-summer-intern-software-engineer-av-ai-platform-33aee645",
+					"company": "GMICA",
+					"title": "2027 Summer Intern – Software Engineer, AV/AI Platform",
+					"city": "Sunnyvale",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-13",
+					"category": "software-engineering"
+				},
 				{
 					"slug": "internship-supply-energetics-617c08fd",
 					"company": "Supply Energetics",
@@ -163,17 +317,6 @@
 					"company": "Harbinger Motors Inc.",
 					"title": "Intern, Zonal Control Modules",
 					"city": "Garden Grove, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-12",
-					"category": "other"
-				},
-				{
-					"slug": "test-engineering-intern-bs-summer-2027-marvell-31aaf57c",
-					"company": "Marvell",
-					"title": "Test Engineering Intern, BS - Summer 2027",
-					"city": "Santa Clara, CA",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -399,17 +542,6 @@
 					"salary": "$13",
 					"posted": "2026-12-11",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "branch-operations-intern-republic-finance-8ae40725",
-					"company": "Republic Finance",
-					"title": "Branch Operations Intern",
-					"city": "Florence, SC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$15",
-					"posted": "2026-12-11",
-					"category": "operations"
 				},
 				{
 					"slug": "ai-research-intern-bs-ms-atoms-dcb1fe48",
@@ -3437,17 +3569,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "business-intern-project-management-winter-2026-parsons-technical-services-inc-a35fed96",
-					"company": "Parsons Technical Services, Inc.",
-					"title": "Business Intern - Project Management (Winter 2026)",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-11",
-					"category": "other"
-				},
-				{
 					"slug": "technical-program-management-intern-tools-automation-and-nvidia-a4984d9c",
 					"company": "Nvidia",
 					"title": "Technical Program Management Intern, Tools Automation and Agentic Workflows - Summer 2027",
@@ -3848,17 +3969,6 @@
 					"company": "Lanteris Space",
 					"title": "Intern, GNC Engineer",
 					"city": "Palo Alto, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-11",
-					"category": "other"
-				},
-				{
-					"slug": "intern-structures-design-engineering-lanteris-space-6da3d8f4",
-					"company": "Lanteris Space",
-					"title": "Intern, Structures Design Engineering",
-					"city": "Mountain View, CA",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -4702,17 +4812,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "computer-engineering-intern-spring-2027-de7132e8",
-					"company": "Parsons Technical Services, Inc.",
-					"title": "Computer Engineering - Intern (Spring 2027)",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-11",
-					"category": "other"
-				},
-				{
 					"slug": "gas-utilities-intern-bf160379",
 					"company": "Leidos",
 					"title": "Gas Utilities Intern",
@@ -4810,17 +4909,6 @@
 					"salary": null,
 					"posted": "2026-12-11",
 					"category": "finance"
-				},
-				{
-					"slug": "biotherapeutics-process-development-co-op-cell-line-f577b3a2",
-					"company": "Takeda Innovation Solutions Mexico S.A de C.V",
-					"title": "Biotherapeutics Process Development Co-op – Cell Line Development: CHO Cell Engineering",
-					"city": "Cambridge, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-11",
-					"category": "other"
 				},
 				{
 					"slug": "skillbridge-fellowship-e39c7e00",
@@ -7540,17 +7628,6 @@
 					"category": "software-engineering"
 				},
 				{
-					"slug": "program-internship-graduate-or-masters-associate-osf-services-berlin-gmbh-a1369d0d",
-					"company": "OSF Services Berlin GmbH",
-					"title": "Program Internship (Graduate or Masters Associate)",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "other"
-				},
-				{
 					"slug": "spring-2027-intern-operations-support-specialist-live-oak-banking-company-18d6b2ba",
 					"company": "Live Oak Banking Company",
 					"title": "SPRING 2027 Intern: Operations Support Specialist",
@@ -8968,39 +9045,6 @@
 					"salary": null,
 					"posted": "2026-12-10",
 					"category": "other"
-				},
-				{
-					"slug": "2027-systems-engineering-intern-apopka-fl-northrop-grumman-8352c178",
-					"company": "Northrop Grumman",
-					"title": "2027 Systems Engineering Intern – Apopka FL",
-					"city": "Apopka, FL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "other"
-				},
-				{
-					"slug": "2027-h-w-mechanical-engineering-intern-apopka-fl-northrop-grumman-3d488313",
-					"company": "Northrop Grumman",
-					"title": "2027 H/W Mechanical Engineering Intern – Apopka FL",
-					"city": "Apopka, FL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "2027-h-w-electronics-engineering-intern-apopka-fl-northrop-grumman-64a21e54",
-					"company": "Northrop Grumman",
-					"title": "2027 H/W Electronics Engineering Intern – Apopka FL",
-					"city": "Apopka, FL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-10",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "ai-efficiency-intern-hpe-c9eb6cc6",
@@ -10970,53 +11014,129 @@
 					"salary": null,
 					"posted": "2026-12-09",
 					"category": "other"
-				},
-				{
-					"slug": "productivity-engineering-intern-forward-c092d9f7",
-					"company": "Forward",
-					"title": "Productivity Engineering Intern",
-					"city": "Santa Clara",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$40",
-					"posted": "2026-12-09",
-					"category": "other"
-				},
-				{
-					"slug": "91-summer-2027-93-office-of-people-and-culture-internship-whitney-museum-of-american-art-9e800ec1",
-					"company": "Whitney Museum of American Art",
-					"title": "&#91;Summer 2027&#93; Office of People and Culture Internship",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$6,500",
-					"posted": "2026-12-09",
-					"category": "other"
-				},
-				{
-					"slug": "early-careers-compensation-internship-work-and-rewards-new-wtw-cd96b8ca",
-					"company": "WTW",
-					"title": "Early Careers: Compensation Internship (Work and Rewards) - New York - Summer 2027",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$28 – $30",
-					"posted": "2026-12-09",
-					"category": "other"
-				},
-				{
-					"slug": "91-summer-2027-93-digital-content-internship-whitney-museum-of-american-art-bef030f1",
-					"company": "Whitney Museum of American Art",
-					"title": "&#91;Summer 2027&#93; Digital Content Internship",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$6,500",
-					"posted": "2026-12-09",
-					"category": "marketing"
 				}
 			],
 			"closed": [
+				{
+					"slug": "test-engineering-intern-bs-summer-2027-marvell-31aaf57c",
+					"company": "Marvell",
+					"title": "Test Engineering Intern, BS - Summer 2027",
+					"city": "Santa Clara, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-12",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "branch-operations-intern-republic-finance-8ae40725",
+					"company": "Republic Finance",
+					"title": "Branch Operations Intern",
+					"city": "Florence, SC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$15",
+					"posted": "2026-12-11",
+					"category": "operations",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "business-intern-project-management-winter-2026-parsons-technical-services-inc-a35fed96",
+					"company": "Parsons Technical Services, Inc.",
+					"title": "Business Intern - Project Management (Winter 2026)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "intern-structures-design-engineering-lanteris-space-6da3d8f4",
+					"company": "Lanteris Space",
+					"title": "Intern, Structures Design Engineering",
+					"city": "Mountain View, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "computer-engineering-intern-spring-2027-de7132e8",
+					"company": "Parsons Technical Services, Inc.",
+					"title": "Computer Engineering - Intern (Spring 2027)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "biotherapeutics-process-development-co-op-cell-line-f577b3a2",
+					"company": "Takeda Innovation Solutions Mexico S.A de C.V",
+					"title": "Biotherapeutics Process Development Co-op – Cell Line Development: CHO Cell Engineering",
+					"city": "Cambridge, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-11",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "program-internship-graduate-or-masters-associate-osf-services-berlin-gmbh-a1369d0d",
+					"company": "OSF Services Berlin GmbH",
+					"title": "Program Internship (Graduate or Masters Associate)",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "2027-systems-engineering-intern-apopka-fl-northrop-grumman-8352c178",
+					"company": "Northrop Grumman",
+					"title": "2027 Systems Engineering Intern – Apopka FL",
+					"city": "Apopka, FL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "other",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "2027-h-w-mechanical-engineering-intern-apopka-fl-northrop-grumman-3d488313",
+					"company": "Northrop Grumman",
+					"title": "2027 H/W Mechanical Engineering Intern – Apopka FL",
+					"city": "Apopka, FL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-14"
+				},
+				{
+					"slug": "2027-h-w-electronics-engineering-intern-apopka-fl-northrop-grumman-64a21e54",
+					"company": "Northrop Grumman",
+					"title": "2027 H/W Electronics Engineering Intern – Apopka FL",
+					"city": "Apopka, FL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-10",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-14"
+				},
 				{
 					"slug": "nurse-intern-medical-icu-ascension-64ae4718",
 					"company": "Ascension",

@@ -4,12 +4,13 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-66 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+67 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Genesis Global<br>Group** | 🆕 Spring 2027 For-Credit Warehouse Logistics Intern | 🇺🇸 Hamilton Township, NJ | — | Remote | Dec 13 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/spring-2027-for-credit-warehouse-logistics-intern-genesis-global-group-e37c3481?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Robinhood** | Financial Reporting Intern (Summer 2027) | 🇺🇸 Menlo Park, CA | $24.65–29 | On-site | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/financial-reporting-intern-summer-2027-robinhood-37064d68?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **BPM LLP** | Tax Intern (Winter 2027) - Full Time | 🇺🇸 San Jose, CA | $29–33/hr | Hybrid | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tax-intern-winter-2027-full-time-bpm-llp-26076f5d?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **BPM LLP** | Tax Intern (Winter 2027)- Part Time | 🇺🇸 San Jose, CA | $29–33/hr | Hybrid | Dec 11 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tax-intern-winter-2027-part-time-bpm-llp-57415cc5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
