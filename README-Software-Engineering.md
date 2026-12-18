@@ -4,7 +4,7 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-99 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+101 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -111,7 +111,9 @@
 | **AbbVie** | 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern | 🇺🇸 North Chicago, IL | — | Hybrid | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-global-patient-safety-advanced-capabilities-ai-abbvie-23d59c46?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Ralliant** | AI Product Quality &amp; Innovation Intern (Summer 2027) | 🇺🇸 Beaverton, OR | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-product-quality-innovation-intern-summer-2027-ralliant-b4ff7ee8?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Corcept<br>Therapeutics** | Quality Assurance Intern | 🇺🇸 Redwood City, CA | $27–33 | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/quality-assurance-intern-corcept-therapeutics-b354a98f?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **Woven by Toyota** | Machine Learning Platform Engineer (Internship) | 🇺🇸 Palo Alto, CA | — | Hybrid | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/machine-learning-platform-engineer-internship-woven-by-toyota-41238402?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Whisker** | Machine Learning Engineering Intern | 🇺🇸 Auburn Hills, MI | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/machine-learning-engineering-intern-whisker-2e9f50f5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Cartesian Systems** | Applied ML/CS PhD Internship (3-6 months) | 🇺🇸 Cambridge, MA | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/applied-ml-cs-phd-internship-3-6-months-cartesian-systems-76401b02?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **City of New York** | IT Intern | 🇺🇸 New York City, NY | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/it-intern-city-of-new-york-9cfbb8e8?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Businessolver** | Software Engineering Internship - Java (Work-from-Home) | 🇺🇸 Remote | $23 | Remote | Dec 15 | 🔒 |
 | **NXP USA Inc.** | AI/ML ASIC Design and Implementation Automation Intern - Summer 2027 | 🇺🇸 San Diego, CA | — | On-site | Dec 15 | 🔒 |
 | **Booz Allen<br>Hamilton** | University - 2027 Summer Games Software Developer Intern - Albuquerque, NM | 🇺🇸 Albuquerque, NM | — | Remote | Dec 15 | 🔒 |

@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-82 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+85 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -42,6 +42,7 @@
 | **Four Inc.** | 🆕 Accounting &amp; Finance Intern | 🇺🇸 Herndon, VA | $20 | Hybrid | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/accounting-finance-intern-four-inc-4bc2a627?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Vanguard** | 🆕 Investment Management Fintech Strategies (IMFS) Internship | 🇺🇸 United States | — | Hybrid | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/investment-management-fintech-strategies-imfs-internship-1fa03aa4?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Roper Corporation,<br>Inc.** | 🆕 Finance Internship (Summer 2027) | 🇺🇸 Louisville, KY | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-internship-summer-2027-14021af5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Ryan** | 🆕 Summer 2027 Intern, Real Property Tax | 🇺🇸 Scottsdale, AZ | — | — | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-intern-real-property-tax-fdd3b9c5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **AmerisourceBergen<br>Drug Corporation** | 🆕 Portfolio Operations Intern | 🇺🇸 TX | — | Remote | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/global-job-remote-texas-portfolio-operations-intern-r2613818-1d538b91?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Mars** | 🆕 Summer 2027 Mars Petcare Finance Internship | 🇺🇸 Franklin, TN | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/anklin-summer-2027-mars-petcare-finance-internship-r165566-1-ab78aea5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Armaninollp** | 🆕 Winter 2027 - Tax Intern (Brunswick) | 🇺🇸 Brunswick, GA | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/no-job-duluth-georgia-winter-2027-tax-intern-duluth-jr104236-1eae44d2?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
@@ -95,6 +96,8 @@
 | **AECOM** | Risk Management Intern | 🇺🇸 New York City, NY | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/risk-management-intern-aecom-ef90ab79?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Albers Aerospace** | Summer 2027 Finance Internship Program | 🇺🇸 McKinney, TX | $25/hr | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-finance-internship-program-albers-aerospace-33719436?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Corcept<br>Therapeutics** | Pipeline &amp; Portfolio Market Planning Intern | 🇺🇸 Redwood City, CA | $27–33 | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/pipeline-portfolio-market-planning-intern-corcept-therapeutics-5441fa3e?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **B.F. Saul Company** | Investment Intern (Summer 2027) | 🇺🇸 Bethesda, MD | $30/hr | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/investment-intern-summer-2027-b-f-saul-company-ea9cd8fd?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Performance<br>Contracting Group** | Financial Operations Intern | 🇺🇸 Portland, OR | — | On-site | Dec 15 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/financial-operations-intern-performance-contracting-group-7eb400e9?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Enterprise** | Accounting Internship in Downtown Honolulu | 🇺🇸 Honolulu, HI | $20 | — | Dec 15 | 🔒 |
 | **Pulte Homes of New<br>England LLC** | Finance Intern Summer 2027 - Central Florida | 🇺🇸 Orlando, FL | — | On-site | Dec 15 | 🔒 |
 | **Origin Bank** | Commercial Lending Intern | 🇺🇸 Ruston, LA | — | On-site | Dec 15 | 🔒 |
