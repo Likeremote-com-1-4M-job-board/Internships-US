@@ -4,7 +4,7 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-57 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+55 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -20,6 +20,7 @@
 | **CORSAIR** | 🆕 Demand &amp; Supply Planning Analyst Intern | 🇺🇸 Milpitas, CA | $30 | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/demand-supply-planning-analyst-intern-corsair-739377be?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Oil-Dri<br>Corporation of<br>America** | 🆕 Application Delivery Intern | 🇺🇸 Chicago, IL | $18 | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/application-delivery-intern-oil-dri-corporation-of-america-fb3d0648?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Chromalloy** | 🆕 Procurement - Intern | 🇺🇸 Windsor, CT | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/procurement-intern-chromalloy-d7d9c8e0?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **The TJX Companies,<br>Inc.** | 🆕 Supply Chain Loss Prevention Internship (Summer 2027) - Worcester, MA | 🇺🇸 Worcester, MA | — | On-site | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/supply-chain-loss-prevention-internship-summer-2027-the-tjx-companies-inc-a1c0fe6c?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Papa John's USA,<br>Inc.** | 🆕 2027 Summer Intern - Supply Chain | 🇺🇸 United States | — | — | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-summer-intern-supply-chain-papa-john-s-usa-inc-dd5e50a0?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Amgen Inc.** | 🆕 Undergrad Intern - Operations - Global Supply Chain - Remote (Summer 2027) | 🇺🇸 Remote | — | Remote | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/undergrad-intern-operations-global-supply-chain-remote-amgen-inc-11c30d35?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **GE Vernova** | 🆕 Supply Chain Intern | 🇺🇸 Parsippany, NJ | — | — | Dec 18 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/supply-chain-intern-ge-vernova-e2ef2dbd?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
@@ -74,9 +75,6 @@
 | **Marvell** | Indirect Procurement Intern, MBA/MS - Summer 2027 | 🇺🇸 Santa Clara, CA | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/indirect-procurement-intern-mba-ms-summer-2027-marvell-9f2e82c5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **USA - Smith<br>Nephew, Inc.** | Operational Excellence Engineering Intern | 🇺🇸 Memphis, TN | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operational-excellence-engineering-intern-usa-smith-nephew-inc-e8efc8e4?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **KION Group** | Engineering &amp; Delivery Optimization Co-op Intern | 🇺🇸 Grand Rapids, MI | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/engineering-delivery-optimization-co-op-intern-kion-group-88155955?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **Marmon Aerospace<br>Defense LLC** | Fleet Engineering Intern | 🇺🇸 Chicago, IL | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/fleet-engineering-intern-marmon-aerospace-defense-llc-cbb61f4e?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **TOKYO ELECTRON<br>AMERICA, INC.** | Supply Chain Solutions Procurement Summer 2027 Intern | 🇺🇸 United States | — | — | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/supply-chain-solutions-procurement-summer-2027-intern-tokyo-electron-america-inc-bc56f586?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **Lanteris Space** | Intern, Supply Chain Services | 🇺🇸 Palo Alto, CA | — | On-site | Dec 16 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-supply-chain-services-lanteris-space-dcd41a7c?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Lee Enterprises** | Reporter Internship-St. Louis Post-Dispatch | 🇺🇸 Jefferson City, MO | — | On-site | Dec 16 | 🔒 |
 | **McDonald's** | Supply Chain Intern | 🇺🇸 Chicago, IL | $27 | Hybrid | Dec 16 | 🔒 |
 | **Genentech** | 2027 Summer Intern - Hillsboro Technical Operations | 🇺🇸 Hillsboro | — | — | Dec 16 | 🔒 |
