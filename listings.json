@@ -1,20 +1,86 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-20T21:38:55.984Z",
-		"hash": "493926bccbe43de35aa8d26784000a79843975c6d3f6b170c59d4c703f08a344",
-		"open_total": 12239,
+		"generated_at": "2026-12-21T05:44:02.826Z",
+		"hash": "e5ec281058e1f7f8c35b9689fbd31122e13f669f61fc9dffd041d3b32afc590f",
+		"open_total": 11723,
 		"regions": {
 			"us": {
-				"feed_count": 12239,
+				"feed_count": 11723,
 				"listed": 1000,
-				"closed": 534
+				"closed": 568
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "2027-business-technology-solutions-intern-data-software-abbvie-c471f55a",
+					"company": "AbbVie",
+					"title": "2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)",
+					"city": "North Chicago, IL",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "skillbridge-commissioning-field-technician-dlb-associates-162a00e9",
+					"company": "DLB Associates",
+					"title": "Skillbridge Commissioning Field Technician",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "intern-county-of-anoka-9aa2298d",
+					"company": "County of Anoka",
+					"title": "Intern",
+					"city": "Anoka, MN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "2027-corporate-affairs-summer-analyst-blackstone-66cd5c3e",
+					"company": "Blackstone",
+					"title": "2027 Corporate Affairs Summer Analyst",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "anesthesia-tech-intern-wmcg-prn-wellstar-health-system-inc-274b7cb1",
+					"company": "Wellstar Health System, Inc.",
+					"title": "Anesthesia Tech Intern-WMCG PRN",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "other"
+				},
+				{
+					"slug": "mechanical-engineering-intern-ltf-club-management-co-llc-c6a8f348",
+					"company": "LTF Club Management Co, LLC",
+					"title": "Mechanical Engineering Intern",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-20",
+					"category": "hardware-engineering"
+				},
 				{
 					"slug": "brand-and-creative-studio-editor-intern-intuitive-b66333dc",
 					"company": "Intuitive",
@@ -885,6 +951,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "coaching-scouting-data-intern-the-33rd-team-0166f0e9",
+					"company": "The 33rd Team",
+					"title": "Coaching & Scouting Data Intern",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": "$25",
+					"posted": "2026-12-18",
+					"category": "other"
+				},
+				{
 					"slug": "ai-data-scientist-intern-summer-2027-tanium-158a6e1d",
 					"company": "Tanium",
 					"title": "AI Data Scientist Intern - Summer 2027",
@@ -1356,17 +1433,6 @@
 					"salary": "$17",
 					"posted": "2026-12-18",
 					"category": "marketing"
-				},
-				{
-					"slug": "information-technology-intern-laboratory-applications-atlantic-health-system-0a33fcd9",
-					"company": "Atlantic Health System",
-					"title": "Information Technology Intern - Laboratory Applications",
-					"city": "Morristown, NJ",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
 				},
 				{
 					"slug": "infrastructure-security-intern-2027-gofundme-8e10646a",
@@ -2139,17 +2205,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "early-career-intern-engineering-invesco-96d9b19f",
-					"company": "Invesco",
-					"title": "Early Career Intern - Engineering",
-					"city": "Atlanta, GA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
 					"slug": "portfolio-operations-intern-manning-napier-a7be7d8b",
 					"company": "Manning & Napier",
 					"title": "Portfolio Operations Intern",
@@ -2181,17 +2236,6 @@
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
-				},
-				{
-					"slug": "summer-intern-product-assurance-test-engineer-allegion-77ad2753",
-					"company": "Allegion",
-					"title": "Summer Intern -- Product Assurance Test Engineer",
-					"city": "Farmington, CT",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "enterprise-data-intern-american-family-insurance-b75f4d05",
@@ -2238,89 +2282,12 @@
 					"category": "hardware-engineering"
 				},
 				{
-					"slug": "2028-investment-banking-summer-analyst-sports-entertainment-cibc-e93f1da0",
-					"company": "CIBC",
-					"title": "2028 Investment Banking Summer Analyst - Sports & Entertainment",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "finance"
-				},
-				{
-					"slug": "2028-investment-banking-summer-analyst-industrials-cibc-00e2eb2a",
-					"company": "CIBC",
-					"title": "2028 Investment Banking Summer Analyst - Industrials",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "finance"
-				},
-				{
-					"slug": "2028-investment-banking-summer-analyst-energy-and-cibc-05c26050",
-					"company": "CIBC",
-					"title": "2028 Investment Banking Summer Analyst - Energy and Infrastructure",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "finance"
-				},
-				{
-					"slug": "2028-investment-banking-summer-analyst-energy-infrastructure-cibc-3f9b1854",
-					"company": "CIBC",
-					"title": "2028 Investment Banking Summer Analyst - Energy & Infrastructure (Houston)",
-					"city": "Houston, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "finance"
-				},
-				{
-					"slug": "2028-investment-banking-summer-analyst-industrials-chicago-cibc-5c53ffd7",
-					"company": "CIBC",
-					"title": "2028 Investment Banking Summer Analyst - Industrials (Chicago)",
-					"city": "Chicago, IL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "finance"
-				},
-				{
 					"slug": "internship-talent-strategies-delta-dental-plan-of-michigan-45797862",
 					"company": "Delta Dental Plan of Michigan, Inc.",
 					"title": "Internship-Talent Strategies",
 					"city": "Okemos, MI",
 					"country_code": "US",
 					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "summer-2027-intern-clinical-trial-strategy-delivery-remote-vertex-pharmaceuticals-7a5f13b4",
-					"company": "Vertex Pharmaceuticals",
-					"title": "Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote)",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "summer-2027-intern-analytical-development-drug-substance-vertex-pharmaceuticals-931a9af0",
-					"company": "Vertex Pharmaceuticals",
-					"title": "Summer 2027 Intern, Analytical Development Drug Substance Control Strategy",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
@@ -2552,17 +2519,6 @@
 					"city": "DC",
 					"country_code": "US",
 					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "digital-ic-design-intern-bs-summer-2027-marvell-bb0e9e03",
-					"company": "Marvell",
-					"title": "Digital IC Design Intern, BS - Summer 2027",
-					"city": "Santa Clara, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
@@ -4460,50 +4416,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "ge-vernova-global-projects-transformation-intern-2027-81f7cf72",
-					"company": "GE Vernova",
-					"title": "GE Vernova Global Projects Transformation Intern 2027",
-					"city": "Schenectady, NY",
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "power-conversion-and-storage-solutions-spring-co-op-intern-ge-vernova-7057b199",
-					"company": "GE Vernova",
-					"title": "Power Conversion and Storage Solutions Spring Co-Op/Intern 2027 Jan-May",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "pcs-application-engineering-co-op-intern-summer-2027-ge-vernova-ace17f42",
-					"company": "GE Vernova",
-					"title": "PCS Application Engineering Co-Op/Intern - Summer 2027",
-					"city": null,
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "supply-chain-intern-ge-vernova-e2ef2dbd",
-					"company": "GE Vernova",
-					"title": "Supply Chain Intern",
-					"city": "Parsippany, NJ",
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "operations"
-				},
-				{
 					"slug": "best-sales-intern-security-systems-str-johnson-controls-fire-d5eb13ac",
 					"company": "STR Johnson Controls Fire Protection LP",
 					"title": "BEST Sales Intern - Security Systems",
@@ -5318,28 +5230,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "summer-intern-mechanical-engineer-golden-co-58570e11",
-					"company": "Allegion",
-					"title": "Summer Intern – Mechanical Engineer – Indianapolis, IN",
-					"city": "Indianapolis, IN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "design-for-test-intern-bs-summer-2027-f5ad05c3",
-					"company": "Marvell",
-					"title": "Design for Test Intern, BS - Summer 2027",
-					"city": "Morrisville, NC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
 					"slug": "2027-summer-internship-program-facilities-operations-intern-abc504e3",
 					"company": "Federal Reserve Bank of Richmond",
 					"title": "2027 Summer Internship Program - Facilities Operations Intern",
@@ -5538,17 +5428,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "e-engineer-full-stack-backend-i-intern-united-states-2025924-550a6a6d",
-					"company": "Cisco",
-					"title": "Software Engineer Full Stack / Backend I (Intern) – United States",
-					"city": "San Jose, CA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "k-new-york-construction-management-intern-summer-2027-jr6225-576a58a7",
 					"company": "STV Incorporated",
 					"title": "Construction Management Intern - Summer 2027",
@@ -5654,17 +5533,6 @@
 					"city": "Lower Gwynedd Township, PA",
 					"country_code": "US",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-18",
-					"category": "other"
-				},
-				{
-					"slug": "ent-program-large-molecule-analytical-sciences-co-op-r413293-e7cd60b8",
-					"company": "Intervet International Gm",
-					"title": "2027 Future Talent Program – Large Molecule Analytical Sciences Co-op",
-					"city": "West Point, PA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-18",
 					"category": "other"
@@ -6298,17 +6166,6 @@
 				},
 				{
 					"slug": "financial-analyst-intern-one-finance-oracle-73a97129",
-					"company": "Oracle",
-					"title": "Financial Analyst Intern-One Finance",
-					"city": "Nashville, TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$19.09 – $36.35",
-					"posted": "2026-12-17",
-					"category": "finance"
-				},
-				{
-					"slug": "financial-analyst-intern-one-finance-oracle-e7158ccc",
 					"company": "Oracle",
 					"title": "Financial Analyst Intern-One Finance",
 					"city": "Nashville, TN",
@@ -7430,17 +7287,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "technical-talent-development-intern-bs-ba-summer-2027-marvell-6c35217e",
-					"company": "Marvell",
-					"title": "Technical Talent Development Intern, BS/BA - Summer 2027",
-					"city": "Santa Clara, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
 					"slug": "software-engineer-intern-sps-commerce-1709be4a",
 					"company": "SPS Commerce",
 					"title": "Software Engineer Intern",
@@ -7461,39 +7307,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "summer-2027-intern-revenue-accounting-vertex-pharmaceuticals-ad631bd4",
-					"company": "Vertex Pharmaceuticals",
-					"title": "Summer 2027 Intern, Revenue Accounting",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
-				},
-				{
-					"slug": "summer-2027-intern-statistical-programming-remote-vertex-pharmaceuticals-76c29590",
-					"company": "Vertex Pharmaceuticals",
-					"title": "Summer 2027 Intern, Statistical Programming (Remote)",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "summer-2027-intern-clinical-data-management-vertex-pharmaceuticals-2ed3d016",
-					"company": "Vertex Pharmaceuticals",
-					"title": "Summer 2027 Intern, Clinical Data Management",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
 				},
 				{
 					"slug": "cyber-security-intern-analytical-mechanics-5b1ad7b0",
@@ -7670,17 +7483,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
-				},
-				{
-					"slug": "project-operations-and-finance-intern-summer-2027-hntb-0b474ea0",
-					"company": "HNTB",
-					"title": "Project Operations and Finance Intern - Summer 2027",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "finance"
 				},
 				{
 					"slug": "ios-ipados-engineering-intern-monolithicpower-8e3cd87c",
@@ -8563,17 +8365,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "marketing-intern-summer-2027-medtronic-23474dc5",
-					"company": "Medtronic",
-					"title": "Marketing Intern – Summer 2027",
-					"city": "Lafayette, CO",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
-				},
-				{
 					"slug": "marketing-intern-summer-2027-medtronic-e3191385",
 					"company": "Medtronic",
 					"title": "Marketing Intern – Summer 2027",
@@ -8792,28 +8583,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
-				},
-				{
-					"slug": "enterprise-strategy-intern-spring-2027-jan-april-ge-vernova-dc5e7af6",
-					"company": "GE Vernova",
-					"title": "Enterprise Strategy Intern Spring 2027 Jan - April",
-					"city": "Cambridge",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "ge-vernova-schenectady-manufacturing-engineering-summer-fall-31aaff8c",
-					"company": "GE Vernova",
-					"title": "GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)",
-					"city": "Schenectady, NY",
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "intern-it-business-analyst-labcorp-34aa0d09",
@@ -9223,28 +8992,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "summer-graphic-digital-design-co-op-north-american-oral-care-procter-gamble-dbc26785",
-					"company": "Procter & Gamble",
-					"title": "Summer Graphic / Digital Design Co-op, North American Oral Care Design Studio (Oral-B & Crest) | Cincinnati, Ohio",
-					"city": "Cincinnati, OH",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$29 – $50",
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "devops-summer-intern-2027-illinois-tool-works-b7da8b28",
-					"company": "Illinois Tool Works",
-					"title": "DevOps Summer Intern 2027",
-					"city": "FL",
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "engineering-intern-etnyre-international-2ab70ad1",
 					"company": "Etnyre International",
 					"title": "Engineering Intern",
@@ -9344,17 +9091,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "2027-environmental-health-and-safety-product-safety-intern-applied-materials-567b1396",
-					"company": "Applied Materials",
-					"title": "2027 Environmental, Health and Safety / Product Safety Intern (Bachelors/Masters - Multiple Locations)",
-					"city": "Santa Clara, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
 					"slug": "2027-summer-intern-clinical-ai-ai-for-biology-translation-genentech-0c40adde",
 					"company": "Genentech",
 					"title": "2027 Summer Intern - Clinical AI | AI for Biology & Translation (AIBT)",
@@ -9364,28 +9100,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "software-engineering"
-				},
-				{
-					"slug": "public-policy-intern-summer-2027-crowdstrike-israel-rd-ltd-f41c6155",
-					"company": "CrowdStrike Israel RD Ltd",
-					"title": "Public Policy Intern - Summer 2027",
-					"city": "Sunnyvale, CA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
-				},
-				{
-					"slug": "corporate-philanthropy-intern-bachelor-s-summer-2027-ff131559",
-					"company": "Marvell",
-					"title": "Corporate Philanthropy Intern, Bachelor's - Summer 2027",
-					"city": "Santa Clara, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "other"
 				},
 				{
 					"slug": "corporate-philanthropy-intern-bachelor-s-summer-2027-bc052da8",
@@ -9419,17 +9133,6 @@
 					"salary": null,
 					"posted": "2026-12-17",
 					"category": "other"
-				},
-				{
-					"slug": "product-marketing-intern-mba-summer-2027-a7a54efa",
-					"company": "Marvell",
-					"title": "Product Marketing Intern, MBA - Summer 2027",
-					"city": "Santa Clara, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-17",
-					"category": "marketing"
 				},
 				{
 					"slug": "finance-internship-summer-2027-14021af5",
@@ -10983,17 +10686,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "research-sales-internship-summer-2027-sig-bdd1c038",
-					"company": "SIG",
-					"title": "Research Sales Internship: Summer 2027",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$105,000",
-					"posted": "2026-12-16",
-					"category": "other"
-				},
-				{
 					"slug": "human-resources-intern-enerfab-30cc8394",
 					"company": "Enerfab",
 					"title": "Human Resources Intern",
@@ -11014,9 +10706,725 @@
 					"salary": "$16.50 – $17.60",
 					"posted": "2026-12-16",
 					"category": "marketing"
+				},
+				{
+					"slug": "ranid-frogs-project-intern-arizona-department-of-fd13f9dc",
+					"company": "Arizona Department of Administration",
+					"title": "Ranid Frogs Project Intern",
+					"city": "Douglas",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$16.50",
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "fire-protection-engineering-intern-coffman-engineers-inc-24838d97",
+					"company": "Coffman Engineers, Inc.",
+					"title": "Fire Protection Engineering Intern",
+					"city": "Raleigh, NC",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "marketing-intern-part-time-bos-innovations-201c6671",
+					"company": "BOS Innovations",
+					"title": "Marketing Intern (Part-Time)",
+					"city": "Lexington, KY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "marketing"
+				},
+				{
+					"slug": "2027-interior-design-intern-grimshaw-architects-ec0e85dc",
+					"company": "Grimshaw Architects",
+					"title": "2027 Interior Design Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "photonics-and-optics-co-op-nokia-74d357fe",
+					"company": "Nokia",
+					"title": "Photonics and Optics Co-Op",
+					"city": "Murray Hill, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "sales-summer-2027-intern-honeywell-bd7f54fe",
+					"company": "Honeywell",
+					"title": "Sales- Summer 2027 Intern",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$20.00 – $41.50",
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "marketing-internship-summer-2027-willis-johnson-wealth-51a9bac5",
+					"company": "Willis Johnson Wealth",
+					"title": "Marketing Internship: Summer 2027",
+					"city": "Houston, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$21 – $23",
+					"posted": "2026-12-16",
+					"category": "marketing"
+				},
+				{
+					"slug": "application-engineer-intern-keysight-technologies-177356ee",
+					"company": "Keysight Technologies",
+					"title": "Application Engineer Intern",
+					"city": "Santa Rosa, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$32.03 – $34.49",
+					"posted": "2026-12-16",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "photonics-and-optics-international-co-op-nokia-462920a6",
+					"company": "Nokia",
+					"title": "Photonics and Optics International Co-Op",
+					"city": "Murray Hill, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "bell-labs-fiber-optics-intern-nokia-3ba3a79a",
+					"company": "Nokia",
+					"title": "Bell Labs Fiber Optics Intern",
+					"city": "Murray Hill, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "undergraduate-research-intern-seasonal-the-maritime-aquarium-43519c42",
+					"company": "The Maritime Aquarium",
+					"title": "Undergraduate Research Intern (Seasonal)",
+					"city": "Norwalk, CT",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$17.48",
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "bell-labs-fiber-optics-co-op-nokia-6689b61c",
+					"company": "Nokia",
+					"title": "Bell Labs Fiber Optics Co-op",
+					"city": "Murray Hill, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "financial-planning-intern-albuquerque-nm-summer-2027-allworth-financial-bbba960d",
+					"company": "Allworth Financial",
+					"title": "Financial Planning Intern - Albuquerque, NM (Summer 2027)",
+					"city": "Albuquerque, NM",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$20",
+					"posted": "2026-12-16",
+					"category": "finance"
+				},
+				{
+					"slug": "bell-labs-fiber-optics-intl-co-op-nokia-7ec557a5",
+					"company": "Nokia",
+					"title": "Bell Labs Fiber Optics Intl. Co-op",
+					"city": "Murray Hill, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "dow-skillbridge-diesel-technician-opportunity-cf5581d5",
+					"company": "Cummins",
+					"title": "DoW Skillbridge - Diesel Technician Opportunity",
+					"city": "Indianapolis, IN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "nurse-intern-mi5-community-health-systems-e0aaf40f",
+					"company": "Community Health Systems",
+					"title": "Nurse Intern MI5",
+					"city": "Dothan, AL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "traffic-engineer-intern-aecom-e5edde61",
+					"company": "AECOM",
+					"title": "Traffic Engineer Intern",
+					"city": "Birmingham, AL",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "nokia-bell-labs-rfic-research-co-op-02eed241",
+					"company": "Nokia",
+					"title": "Nokia Bell Labs RFIC Research Co-op",
+					"city": "Murray Hill, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "nokia-bell-labs-thermal-research-intern-2fc4b693",
+					"company": "Nokia",
+					"title": "Nokia Bell Labs Thermal Research Intern",
+					"city": "Murray Hill, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "building-maintenance-intern-mayo-clinic-b82323c9",
+					"company": "Mayo Clinic",
+					"title": "Building Maintenance Intern",
+					"city": "Rochester, MN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "systems-engineering-internship-mbse-integration-innovation-i3-66c176dc",
+					"company": "Integration Innovation (i3)",
+					"title": "Systems Engineering Internship (MBSE)",
+					"city": "Huntsville, AL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "hr-co-op-learning-organizational-development-sherwin-williams-a034ea02",
+					"company": "Sherwin-Williams",
+					"title": "HR Co-Op - Learning & Organizational Development",
+					"city": "Cleveland, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "marketing-internship-vantaca-41b92a95",
+					"company": "Vantaca",
+					"title": "Marketing Internship",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": "$1",
+					"posted": "2026-12-16",
+					"category": "marketing"
+				},
+				{
+					"slug": "intern-construction-services-labella-associates-d6020e81",
+					"company": "LaBella Associates",
+					"title": "Intern - Construction Services",
+					"city": "Rochester, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "accounting-intern-summer-27-evolv-technologies-inc-71778d13",
+					"company": "Evolv Technologies Inc.",
+					"title": "Accounting Intern (Summer '27)",
+					"city": "Waltham, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "finance"
+				},
+				{
+					"slug": "dbhds-summer-intern-commonwealth-of-virginia-53ff4e62",
+					"company": "Commonwealth of Virginia",
+					"title": "DBHDS Summer Intern",
+					"city": "Richmond, VA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$20 – $23",
+					"posted": "2026-12-16",
+					"category": "other"
+				},
+				{
+					"slug": "manufacturing-engineering-intern-armtec-defense-technologies-e77aef4c",
+					"company": "Armtec Defense Technologies",
+					"title": "Manufacturing Engineering Intern",
+					"city": "East Camden, AR",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "intern-graduate-mayo-clinic-9caba0ff",
+					"company": "Mayo Clinic",
+					"title": "Intern-Graduate",
+					"city": "Rochester, MN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-16",
+					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "information-technology-intern-laboratory-applications-atlantic-health-system-0a33fcd9",
+					"company": "Atlantic Health System",
+					"title": "Information Technology Intern - Laboratory Applications",
+					"city": "Morristown, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "early-career-intern-engineering-invesco-96d9b19f",
+					"company": "Invesco",
+					"title": "Early Career Intern - Engineering",
+					"city": "Atlanta, GA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "summer-intern-product-assurance-test-engineer-allegion-77ad2753",
+					"company": "Allegion",
+					"title": "Summer Intern -- Product Assurance Test Engineer",
+					"city": "Farmington, CT",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "2028-investment-banking-summer-analyst-sports-entertainment-cibc-e93f1da0",
+					"company": "CIBC",
+					"title": "2028 Investment Banking Summer Analyst - Sports & Entertainment",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "2028-investment-banking-summer-analyst-industrials-cibc-00e2eb2a",
+					"company": "CIBC",
+					"title": "2028 Investment Banking Summer Analyst - Industrials",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "2028-investment-banking-summer-analyst-energy-and-cibc-05c26050",
+					"company": "CIBC",
+					"title": "2028 Investment Banking Summer Analyst - Energy and Infrastructure",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "2028-investment-banking-summer-analyst-energy-infrastructure-cibc-3f9b1854",
+					"company": "CIBC",
+					"title": "2028 Investment Banking Summer Analyst - Energy & Infrastructure (Houston)",
+					"city": "Houston, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "2028-investment-banking-summer-analyst-industrials-chicago-cibc-5c53ffd7",
+					"company": "CIBC",
+					"title": "2028 Investment Banking Summer Analyst - Industrials (Chicago)",
+					"city": "Chicago, IL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "finance",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "summer-2027-intern-clinical-trial-strategy-delivery-remote-vertex-pharmaceuticals-7a5f13b4",
+					"company": "Vertex Pharmaceuticals",
+					"title": "Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote)",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "summer-2027-intern-analytical-development-drug-substance-vertex-pharmaceuticals-931a9af0",
+					"company": "Vertex Pharmaceuticals",
+					"title": "Summer 2027 Intern, Analytical Development Drug Substance Control Strategy",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "digital-ic-design-intern-bs-summer-2027-marvell-bb0e9e03",
+					"company": "Marvell",
+					"title": "Digital IC Design Intern, BS - Summer 2027",
+					"city": "Santa Clara, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "ge-vernova-global-projects-transformation-intern-2027-81f7cf72",
+					"company": "GE Vernova",
+					"title": "GE Vernova Global Projects Transformation Intern 2027",
+					"city": "Schenectady, NY",
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "power-conversion-and-storage-solutions-spring-co-op-intern-ge-vernova-7057b199",
+					"company": "GE Vernova",
+					"title": "Power Conversion and Storage Solutions Spring Co-Op/Intern 2027 Jan-May",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "pcs-application-engineering-co-op-intern-summer-2027-ge-vernova-ace17f42",
+					"company": "GE Vernova",
+					"title": "PCS Application Engineering Co-Op/Intern - Summer 2027",
+					"city": null,
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "supply-chain-intern-ge-vernova-e2ef2dbd",
+					"company": "GE Vernova",
+					"title": "Supply Chain Intern",
+					"city": "Parsippany, NJ",
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "operations",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "summer-intern-mechanical-engineer-golden-co-58570e11",
+					"company": "Allegion",
+					"title": "Summer Intern – Mechanical Engineer – Indianapolis, IN",
+					"city": "Indianapolis, IN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "design-for-test-intern-bs-summer-2027-f5ad05c3",
+					"company": "Marvell",
+					"title": "Design for Test Intern, BS - Summer 2027",
+					"city": "Morrisville, NC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "e-engineer-full-stack-backend-i-intern-united-states-2025924-550a6a6d",
+					"company": "Cisco",
+					"title": "Software Engineer Full Stack / Backend I (Intern) – United States",
+					"city": "San Jose, CA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "software-engineering",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "ent-program-large-molecule-analytical-sciences-co-op-r413293-e7cd60b8",
+					"company": "Intervet International Gm",
+					"title": "2027 Future Talent Program – Large Molecule Analytical Sciences Co-op",
+					"city": "West Point, PA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-18",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "financial-analyst-intern-one-finance-oracle-e7158ccc",
+					"company": "Oracle",
+					"title": "Financial Analyst Intern-One Finance",
+					"city": "Nashville, TN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$19.09 – $36.35",
+					"posted": "2026-12-17",
+					"category": "finance",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "technical-talent-development-intern-bs-ba-summer-2027-marvell-6c35217e",
+					"company": "Marvell",
+					"title": "Technical Talent Development Intern, BS/BA - Summer 2027",
+					"city": "Santa Clara, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "summer-2027-intern-revenue-accounting-vertex-pharmaceuticals-ad631bd4",
+					"company": "Vertex Pharmaceuticals",
+					"title": "Summer 2027 Intern, Revenue Accounting",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "finance",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "summer-2027-intern-statistical-programming-remote-vertex-pharmaceuticals-76c29590",
+					"company": "Vertex Pharmaceuticals",
+					"title": "Summer 2027 Intern, Statistical Programming (Remote)",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "summer-2027-intern-clinical-data-management-vertex-pharmaceuticals-2ed3d016",
+					"company": "Vertex Pharmaceuticals",
+					"title": "Summer 2027 Intern, Clinical Data Management",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "project-operations-and-finance-intern-summer-2027-hntb-0b474ea0",
+					"company": "HNTB",
+					"title": "Project Operations and Finance Intern - Summer 2027",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "finance",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "marketing-intern-summer-2027-medtronic-23474dc5",
+					"company": "Medtronic",
+					"title": "Marketing Intern – Summer 2027",
+					"city": "Lafayette, CO",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "marketing",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "enterprise-strategy-intern-spring-2027-jan-april-ge-vernova-dc5e7af6",
+					"company": "GE Vernova",
+					"title": "Enterprise Strategy Intern Spring 2027 Jan - April",
+					"city": "Cambridge",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "ge-vernova-schenectady-manufacturing-engineering-summer-fall-31aaff8c",
+					"company": "GE Vernova",
+					"title": "GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)",
+					"city": "Schenectady, NY",
+					"country_code": "US",
+					"work_mode": null,
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "summer-graphic-digital-design-co-op-north-american-oral-care-procter-gamble-dbc26785",
+					"company": "Procter & Gamble",
+					"title": "Summer Graphic / Digital Design Co-op, North American Oral Care Design Studio (Oral-B & Crest) | Cincinnati, Ohio",
+					"city": "Cincinnati, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$29 – $50",
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "devops-summer-intern-2027-illinois-tool-works-b7da8b28",
+					"company": "Illinois Tool Works",
+					"title": "DevOps Summer Intern 2027",
+					"city": "FL",
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "software-engineering",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "2027-environmental-health-and-safety-product-safety-intern-applied-materials-567b1396",
+					"company": "Applied Materials",
+					"title": "2027 Environmental, Health and Safety / Product Safety Intern (Bachelors/Masters - Multiple Locations)",
+					"city": "Santa Clara, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "public-policy-intern-summer-2027-crowdstrike-israel-rd-ltd-f41c6155",
+					"company": "CrowdStrike Israel RD Ltd",
+					"title": "Public Policy Intern - Summer 2027",
+					"city": "Sunnyvale, CA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "corporate-philanthropy-intern-bachelor-s-summer-2027-ff131559",
+					"company": "Marvell",
+					"title": "Corporate Philanthropy Intern, Bachelor's - Summer 2027",
+					"city": "Santa Clara, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "other",
+					"closed_at": "2026-12-21"
+				},
+				{
+					"slug": "product-marketing-intern-mba-summer-2027-a7a54efa",
+					"company": "Marvell",
+					"title": "Product Marketing Intern, MBA - Summer 2027",
+					"city": "Santa Clara, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-17",
+					"category": "marketing",
+					"closed_at": "2026-12-21"
+				},
 				{
 					"slug": "mechanical-engineering-internship-created-solutions-41c43dee",
 					"company": "Created Solutions",
