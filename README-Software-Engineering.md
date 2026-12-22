@@ -4,7 +4,7 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-76 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+90 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -90,6 +90,20 @@
 | **Lanteris Space** | Intern, IT Infrastructure | 🇺🇸 Mountain View, CA | — | On-site | Dec 18 | 🔒 |
 | **Hoar** | IT Internship Spring 2026 | 🇺🇸 Birmingham, AL | — | On-site | Dec 18 | 🔒 |
 | **Cisco** | Software Engineer Full Stack / Backend I (Intern) – United States | 🇺🇸 San Jose, CA | — | Hybrid | Dec 18 | 🔒 |
+| **Prophet** | Software Engineer Intern — AI Foundry &amp; Digital Growth | 🇺🇸 New York City, NY | $1.6k | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineer-intern-ai-foundry-digital-growth-prophet-98da6d18?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Schonfeld** | 2027 Software Engineering Intern | 🇺🇸 Greenwich, CT | $90k–120k | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-software-engineering-intern-schonfeld-23ff947e?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Planet** | Intern, Edge AI | 🇺🇸 San Francisco, CA | $40 | Hybrid | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-edge-ai-planet-eea13c4f?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Honeywell** | Cybersecurity Data Engineering &amp; AI/Analytics Intern | 🇺🇸 Charlotte, NC | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cybersecurity-data-engineering-ai-analytics-intern-honeywell-e56129eb?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Nokia** | Bell Labs Applied AI/ML Research Solutions Intern | 🇺🇸 Murray Hill, NJ | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/bell-labs-applied-ai-ml-research-solutions-intern-nokia-f5e54748?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Planet** | Intern, Geometric Software Engineer | 🇺🇸 San Francisco, CA | $40 | Hybrid | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-geometric-software-engineer-planet-e9153cdd?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Planet** | Intern, Radiometry Software Engineering - Calibration &amp; Validation | 🇺🇸 San Francisco, CA | $40 | Hybrid | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-radiometry-software-engineering-calibration-planet-9c325fa9?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Nokia** | Bell Labs AI-RAN Systems Intern | 🇺🇸 Murray Hill, NJ | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/bell-labs-ai-ran-systems-intern-nokia-6e760553?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Honeywell** | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | 🇺🇸 Atlanta, GA | $20–45 | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/full-stack-software-engineer-co-op-masters-atlanta-ga-honeywell-815b4638?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **The New York Times** | Cybersecurity Intern | 🇺🇸 New York City, NY | $20 | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cybersecurity-intern-the-new-york-times-011156d3?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Vertiv** | AI Intern (January 2027) | 🇺🇸 Huntsville, AL | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-intern-january-2027-vertiv-993b5c27?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Lucid Motors** | Intern, IT Strategy Analyst, Summer 2027 | 🇺🇸 Newark, CA | $41–57 | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-it-strategy-analyst-summer-2027-lucid-motors-1c7c6a08?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Motorola Solutions<br>Egypt** | Intern - Applications Engineer I - Software (Spring 2027) | 🇺🇸 Los Angeles, CA | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-applications-engineer-i-software-spring-2027-motorola-solutions-egypt-a44b13fb?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Hitachi** | Industrial VLM &amp; Knowledge AI Intern | 🇺🇸 Novi, MI | — | On-site | Dec 17 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/industrial-vlm-knowledge-ai-intern-hitachi-5e13294f?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Illinois Tool<br>Works** | DevOps Summer Intern 2027 | 🇺🇸 FL | — | Remote | Dec 17 | 🔒 |
 | **Signet Jewelers** | DBA Intern – Database Operations &amp; Automation | 🇺🇸 Irving, TX | — | On-site | Dec 17 | 🔒 |
 | **Amrock, LLC** | Marketing Application Developer Intern - Summer 2027 | 🇺🇸 Detroit, MI | — | On-site | Dec 17 | 🔒 |
