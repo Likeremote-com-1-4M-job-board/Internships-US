@@ -1,12 +1,12 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-23T13:52:44.673Z",
-		"hash": "fdca16950fb5e1846bea8eaf042cff3a37f164aee15c912387068c651d0e929d",
-		"open_total": 14898,
+		"generated_at": "2026-12-23T18:53:54.659Z",
+		"hash": "75ed2fcd73124385d5a666782b6cecc0f8aaba958f5790b755679a5054f971cc",
+		"open_total": 14921,
 		"regions": {
 			"us": {
-				"feed_count": 14898,
+				"feed_count": 14921,
 				"listed": 1000,
 				"closed": 747
 			}
@@ -16,10 +16,54 @@
 		"us": {
 			"open": [
 				{
+					"slug": "eyemed-vendor-management-summer-2027-intern-3c8b05c7",
+					"company": "EssilorLuxottica",
+					"title": "EyeMed Vendor Management Summer 2027 Intern",
+					"city": "Mason, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "eyemed-digital-experience-summer-2027-intern-0d58eb97",
+					"company": "EssilorLuxottica",
+					"title": "EyeMed Digital Experience Summer 2027 Intern",
+					"city": "Mason, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "eyemed-business-transformation-analytics-summer-2027-intern-840ec5e1",
+					"company": "EssilorLuxottica",
+					"title": "EyeMed Business Transformation & Analytics Summer 2027 Intern",
+					"city": "Mason, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
 					"slug": "water-resources-intern-summer-2027-dowl-e5ea23ff",
 					"company": "DOWL",
 					"title": "Water Resources Intern - Summer 2027",
 					"city": "Lake Oswego, OR",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other"
+				},
+				{
+					"slug": "2027-systems-engineering-intern-charlottesville-va-northrop-grumman-b96ec33b",
+					"company": "Northrop Grumman",
+					"title": "2027 Systems Engineering Intern – Charlottesville VA",
+					"city": "Charlottesville, VA",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -485,6 +529,17 @@
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": "$18",
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "ta-intern-83492f06",
+					"company": "Ericsson",
+					"title": "TA Intern",
+					"city": "Plano, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
 					"posted": "2026-12-22",
 					"category": "other"
 				},
@@ -1545,6 +1600,17 @@
 					"category": "hardware-engineering"
 				},
 				{
+					"slug": "mason-environment-health-and-safety-summer-2027-intern-3e15ce10",
+					"company": "EssilorLuxottica",
+					"title": "Mason Environment, Health, and Safety Summer 2027 Intern",
+					"city": "Mason, OH",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "praktikum-hr-personal-schwerpunkt-recruiting-all-genders-provinzial-c4623b15",
 					"company": "Provinzial",
 					"title": "Praktikum HR/Personal - Schwerpunkt Recruiting (all genders) Münster",
@@ -1587,6 +1653,17 @@
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "other"
+				},
+				{
+					"slug": "operations-management-intern-summer-2027-grain-handling-280259f3",
+					"company": "Cargill",
+					"title": "Operations Management Intern, Summer 2027 - Grain Handling (Multiple U.S. Locations)",
+					"city": "Minneapolis, MN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$21.56 – $29.86",
+					"posted": "2026-12-22",
+					"category": "operations"
 				},
 				{
 					"slug": "student-intern-summer-2027-interiors-lionakis-30b4b406",
@@ -3405,7 +3482,7 @@
 				},
 				{
 					"slug": "intern-ii-community-outreach-erie-insurance-group-1c284093",
-					"company": "Erie Insurance Group",
+					"company": "Erie Insurance",
 					"title": "Intern II (Community Outreach)",
 					"city": "Erie, PA",
 					"country_code": "US",
@@ -3691,7 +3768,7 @@
 				},
 				{
 					"slug": "new-york-supply-chain-analytics-summer-2027-intern-essilorluxottica-group-5ecb7744",
-					"company": "EssilorLuxottica Group",
+					"company": "EssilorLuxottica",
 					"title": "New York Supply Chain Analytics Summer 2027 Intern",
 					"city": "New York City, NY",
 					"country_code": "US",
@@ -3702,7 +3779,7 @@
 				},
 				{
 					"slug": "new-york-frames-brand-management-summer-2027-intern-essilorluxottica-group-934d6270",
-					"company": "EssilorLuxottica Group",
+					"company": "EssilorLuxottica",
 					"title": "New York Frames Brand Management Summer 2027 Intern",
 					"city": "New York City, NY",
 					"country_code": "US",
@@ -3847,7 +3924,7 @@
 					"slug": "winter-environmental-justice-intern-unpaid-commonwealth-of-massachusetts-ca201e76",
 					"company": "Commonwealth of Massachusetts",
 					"title": "Winter Environmental Justice Intern (Unpaid)",
-					"city": null,
+					"city": "Boston, MA",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -4936,7 +5013,7 @@
 					"slug": "facilities-engineer-internship-summer-2027-fa-exty-saasfaprod1-d3334331",
 					"company": "Howmet Aerospace",
 					"title": "Facilities Engineer Internship - Summer 2027",
-					"city": "IN",
+					"city": "La Porte, IN",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -4969,7 +5046,7 @@
 					"slug": "human-resources-internship-summer-2027-fa-exty-saasfaprod1-6b339d12",
 					"company": "Howmet Aerospace",
 					"title": "Human Resources Internship - Summer 2027",
-					"city": "IN",
+					"city": "La Porte, IN",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -4980,7 +5057,7 @@
 					"slug": "quality-engineer-internship-summer-2027-fa-exty-saasfaprod1-b9f58758",
 					"company": "Howmet Aerospace",
 					"title": "Quality Engineer Internship - Summer 2027",
-					"city": "IN",
+					"city": "La Porte, IN",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -4991,7 +5068,7 @@
 					"slug": "finance-intern-summer-2027-fa-exty-saasfaprod1-2305c58e",
 					"company": "Howmet Aerospace",
 					"title": "Finance Intern - Summer 2027",
-					"city": "IN",
+					"city": "La Porte, IN",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -5002,7 +5079,7 @@
 					"slug": "operations-management-internship-summer-2027-fa-exty-saasfaprod1-9e3b8b0f",
 					"company": "Howmet Aerospace",
 					"title": "Operations Management Internship - Summer 2027",
-					"city": "IN",
+					"city": "La Porte, IN",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -5013,7 +5090,7 @@
 					"slug": "continuous-improvement-internship-summer-2027-fa-exty-saasfaprod1-2c958206",
 					"company": "Howmet Aerospace",
 					"title": "Continuous Improvement Internship - Summer 2027",
-					"city": "IN",
+					"city": "La Porte, IN",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -5024,7 +5101,7 @@
 					"slug": "procurement-intern-summer-2027-fa-exty-saasfaprod1-4d990f79",
 					"company": "Howmet Aerospace",
 					"title": "Procurement Intern - Summer 2027",
-					"city": "IN",
+					"city": "La Porte, IN",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -10934,83 +11011,6 @@
 					"city": "North Canton, OH",
 					"country_code": "US",
 					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-19",
-					"category": "other"
-				},
-				{
-					"slug": "process-scientist-material-and-analytical-sciences-co-op-boehringer-ingelheim-5c9ade0d",
-					"company": "Boehringer Ingelheim",
-					"title": "Process Scientist, Material and Analytical Sciences Co-Op",
-					"city": "Ridgefield",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$24 – $33",
-					"posted": "2026-12-19",
-					"category": "other"
-				},
-				{
-					"slug": "computational-chemistry-biophysics-internship-boehringer-ingelheim-6d61f31e",
-					"company": "Boehringer Ingelheim",
-					"title": "Computational Chemistry/Biophysics Internship",
-					"city": "Ridgefield",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$24 – $33",
-					"posted": "2026-12-19",
-					"category": "other"
-				},
-				{
-					"slug": "nursing-intern-d9640814",
-					"company": "Ascension",
-					"title": "Nursing Intern",
-					"city": "Oshkosh, WI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-19",
-					"category": "other"
-				},
-				{
-					"slug": "software-engineering-intern-phd-uber-6c81d59e",
-					"company": "Uber",
-					"title": "Software Engineering Intern (PhD)",
-					"city": "San Francisco, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$72",
-					"posted": "2026-12-19",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "intern-state-community-organizer-georgia-state-office-summer-southern-poverty-law-center-a32c4097",
-					"company": "Southern Poverty Law Center",
-					"title": "Intern, State Community Organizer, Georgia State Office (Summer 2027)",
-					"city": "Atlanta, GA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$18.40",
-					"posted": "2026-12-19",
-					"category": "other"
-				},
-				{
-					"slug": "entertainment-journalist-internship-a-n-publishing-11551797",
-					"company": "A.N. Publishing",
-					"title": "Entertainment Journalist (Internship)",
-					"city": "Los Angeles, CA",
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-19",
-					"category": "other"
-				},
-				{
-					"slug": "creator-economy-and-gaming-journalist-internship-a-n-publishing-891a9aeb",
-					"company": "A.N. Publishing",
-					"title": "Creator Economy and Gaming Journalist (Internship)",
-					"city": "Los Angeles, CA",
-					"country_code": "US",
-					"work_mode": "Remote",
 					"salary": null,
 					"posted": "2026-12-19",
 					"category": "other"

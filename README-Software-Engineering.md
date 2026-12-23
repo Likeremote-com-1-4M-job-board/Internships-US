@@ -4,7 +4,7 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-70 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+69 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -81,7 +81,6 @@
 | **RTX** | Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite) | 🇺🇸 United States | — | On-site | Dec 20 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cyber-electromagnetic-warfare-research-engineer-summer-2027-rtx-9560f071?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **SetPoint Medical** | Software/Firmware Engineering Internship/Co-Op | 🇺🇸 Valencia, CA | $24–27/hr | On-site | Dec 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-firmware-engineering-internship-co-op-setpoint-medical-d7d255dd?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Exowatt** | Physical Systems &amp; AI Spring Intern (Austin) | 🇺🇸 Austin, TX | — | On-site | Dec 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/physical-systems-ai-spring-intern-austin-exowatt-1db6f4bc?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **Uber** | Software Engineering Intern (PhD) | 🇺🇸 San Francisco, CA | $72 | On-site | Dec 19 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineering-intern-phd-uber-6c81d59e?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Lanteris Space** | Intern, IT Support | 🇺🇸 Mountain View, CA | — | On-site | Dec 18 | 🔒 |
 | **Lanteris Space** | Intern, IT Infrastructure | 🇺🇸 Mountain View, CA | — | On-site | Dec 18 | 🔒 |
 | **Hoar** | IT Internship Spring 2026 | 🇺🇸 Birmingham, AL | — | On-site | Dec 18 | 🔒 |
