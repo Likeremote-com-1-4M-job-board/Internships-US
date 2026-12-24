@@ -1411,7 +1411,7 @@ Press **Apply** to open the job on likeremote.com. In Europe? See [Internships-E
 | **ATOMS Careers page** | AI Research Intern (BS/MS) | 🇺🇸 Mountain View, CA | $70 | On-site | Dec 11 | 🔒 |
 | **Socotec** | Construction Materials Engineering Technician - Internship/Co-op | 🇺🇸 Hamptonburgh, NY | — | On-site | Dec 11 | 🔒 |
 | **The Wonderful<br>Company** | Wonderful Scholar Summer Internship, High School Success | 🇺🇸 Shafter, CA | $19 | On-site | Dec 11 | 🔒 |
-| **Fa Exty<br>Saasfaprod1** | 2026 Winter Intern – Accounting | 🇺🇸 Dover, NJ | — | On-site | Dec 11 | 🔒 |
+| **Howmet Aerospace** | 2026 Winter Intern – Accounting | 🇺🇸 Dover, NJ | — | On-site | Dec 11 | 🔒 |
 | **Gerresheimer** | Business Analyst Intern - Digital Transformation and AI | 🇺🇸 Peachtree City, GA | €1.80 | Hybrid | Dec 11 | 🔒 |
 | **Renesas<br>Electronics** | Field Applications Engineer Intern | 🇺🇸 Bridgewater, NJ | — | On-site | Dec 11 | 🔒 |
 | **Ascension** | Student Nurse Intern Pediatric ICU | 🇺🇸 Indianapolis, IN | — | On-site | Dec 11 | 🔒 |

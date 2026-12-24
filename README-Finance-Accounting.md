@@ -98,7 +98,7 @@
 | **Origin Bank** | Commercial Lending Intern | 🇺🇸 Ruston, LA | — | On-site | Dec 15 | 🔒 |
 | **First National<br>Bank of Omaha** | Northland Capital Markets Investment Banking Analyst - Intern | 🇺🇸 Minneapolis, MN | — | On-site | Dec 15 | 🔒 |
 | **AmeriHome Mortgage<br>Company, LLC** | Summer 2027 Internship - Phoenix, AZ - Credit Intelligence | 🇺🇸 Phoenix, AZ | — | On-site | Dec 15 | 🔒 |
-| **Fa Exty<br>Saasfaprod1** | 2026 Winter Intern – Accounting | 🇺🇸 Dover, NJ | — | On-site | Dec 11 | 🔒 |
+| **Howmet Aerospace** | 2026 Winter Intern – Accounting | 🇺🇸 Dover, NJ | — | On-site | Dec 11 | 🔒 |
 | **General Dynamics<br>Information<br>Technology** | GDIT Summer Internship Program - Summer 2027 Tax Accountant Internship | 🇺🇸 Herndon, VA | — | Hybrid | Dec 11 | 🔒 |
 | **CrowdStrike Israel<br>RD Ltd** | Finance Intern (Summer 2027) | 🇺🇸 Sunnyvale, CA | — | On-site | Dec 10 | 🔒 |
 | **LabCorp** | Intern - Tax, Treasury and Risk Management | 🇺🇸 Durham, NC | — | On-site | Dec 10 | 🔒 |
