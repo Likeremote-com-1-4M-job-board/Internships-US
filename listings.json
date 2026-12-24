@@ -1,20 +1,328 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-24T13:56:46.181Z",
-		"hash": "7b5d3dfb3349f6fe8de3dac340f27426eb2f618633af7198fbfc2f1c441296e2",
-		"open_total": 15216,
+		"generated_at": "2026-12-24T22:58:45.015Z",
+		"hash": "e8aa14476df7d45ae80237ddcb1709617f3502d1b3cc5ce8963bc878896c5161",
+		"open_total": 15220,
 		"regions": {
 			"us": {
-				"feed_count": 15216,
+				"feed_count": 15220,
 				"listed": 1000,
-				"closed": 769
+				"closed": 770
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "2027-cuny-conservation-training-summer-internship-program-museum-of-modern-art-672dea4a",
+					"company": "Museum of Modern Art",
+					"title": "2027 CUNY Conservation Training Summer Internship Program",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$6,160",
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "2027-moma-summer-internship-retail-finance-museum-of-modern-art-b85866ae",
+					"company": "Museum of Modern Art",
+					"title": "2027 MoMA Summer Internship - Retail, Finance",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$6,160",
+					"posted": "2026-12-24",
+					"category": "finance"
+				},
+				{
+					"slug": "nurse-intern-oncology-ascension-472c7fad",
+					"company": "Ascension",
+					"title": "Nurse Intern Oncology",
+					"city": "Wichita, KS",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "nurse-intern-oncology-ascension-c894e665",
+					"company": "Ascension",
+					"title": "Nurse Intern Oncology",
+					"city": "Wichita, KS",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "wonderful-csr-internship-strategy-the-wonderful-company-412963d2",
+					"company": "The Wonderful Company",
+					"title": "Wonderful CSR Internship, Strategy",
+					"city": "Los Angeles, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$19",
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "wonderful-csr-internship-graphic-design-the-wonderful-company-b02e3f7d",
+					"company": "The Wonderful Company",
+					"title": "Wonderful CSR Internship, Graphic Design",
+					"city": "Los Angeles, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$19",
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "summer-2027-loan-operations-internship-summit-credit-union-2733ff0c",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 -Loan Operations Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "finance"
+				},
+				{
+					"slug": "summer-2027-human-resources-internship-summit-credit-union-156c450e",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 -Human Resources Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "summer-2027-risk-management-internship-summit-credit-union-5823b050",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 -Risk Management Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "finance"
+				},
+				{
+					"slug": "summer-2027-accounting-internship-summit-credit-union-0f749fd1",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 -Accounting Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "finance"
+				},
+				{
+					"slug": "summer-2027-branch-sales-services-internship-summit-credit-union-ab39e57d",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 Branch Sales & Services Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "intern-083502-adp-81698146",
+					"company": "ADP",
+					"title": "Intern-083502",
+					"city": "Norfolk, VA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "life-safety-fire-life-safety-engineering-intern-socotec-a02e7c73",
+					"company": "Socotec",
+					"title": "Life Safety – Fire & Life Safety Engineering Intern",
+					"city": "Coral Gables, FL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "life-safety-fire-life-safety-engineering-intern-socotec-75e7daee",
+					"company": "Socotec",
+					"title": "Life Safety – Fire & Life Safety Engineering Intern",
+					"city": "Worcester, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "building-envelope-internship-socotec-fdc006d6",
+					"company": "Socotec",
+					"title": "Building Envelope Internship",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "construction-materials-engineering-technician-co-op-socotec-0ad76d73",
+					"company": "Socotec",
+					"title": "Construction Materials Engineering Technician Co-Op/Internship",
+					"city": "Schuylerville, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "construction-materials-engineering-technician-co-op-socotec-304ac2a8",
+					"company": "Socotec",
+					"title": "Construction Materials Engineering Technician Co-Op/Internship",
+					"city": "Harpursville, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "construction-materials-engineering-technician-co-op-socotec-4ac76c76",
+					"company": "Socotec",
+					"title": "Construction Materials Engineering Technician Co-Op/Internship",
+					"city": "Newtown, CT",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "construction-materials-engineering-technician-co-op-socotec-63e8390e",
+					"company": "Socotec",
+					"title": "Construction Materials Engineering Technician Co-Op/Internship",
+					"city": "Hamptonburgh, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "summer-2027-information-secruity-internship-summit-credit-union-ed936afb",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 - Information Secruity Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "summer-2027-data-analyst-internship-summit-credit-union-65f0428c",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 - Data Analyst Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "summer-2027-software-engineer-internship-summit-credit-union-71e08a20",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 - Software Engineer Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "summer-2027-learning-experience-and-career-development-summit-credit-union-f5c230b5",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 - Learning Experience and Career Development Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "kravet-recruitee-com-o-lee-jofa-textile-design-internship-2d1c4779",
+					"company": "Kravet LLC",
+					"title": "Lee Jofa Textile Design Internship",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$17 / hour",
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "summer-2027-payment-services-fraud-internship-summit-credit-union-f8e1fa5f",
+					"company": "Summit Credit Union",
+					"title": "Summer 2027 - Payment Services (Fraud) Internship",
+					"city": "Cottage Grove, WI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "finance"
+				},
+				{
+					"slug": "it-systems-administrator-intern-part-time-pitch-aeronautics-inc-890279f7",
+					"company": "Pitch Aeronautics Inc.",
+					"title": "IT Systems Administrator Intern (Part-Time)",
+					"city": "Boise, ID",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$18 / hour",
+					"posted": "2026-12-24",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "corporate-investment-banking-intern-standard-bank-group-c383f904",
+					"company": "Standard Bank Group",
+					"title": "Corporate & Investment Banking Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "finance"
+				},
+				{
+					"slug": "networks-cns-intern-c7461605",
+					"company": "Ericsson",
+					"title": "Networks CNS Intern",
+					"city": "Plano, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
 				{
 					"slug": "construction-internship-program-rpm-international-b435d1ce",
 					"company": "RPM International",
@@ -27,10 +335,142 @@
 					"category": "other"
 				},
 				{
+					"slug": "ai-research-intern-intuitive-cd5d63d4",
+					"company": "Intuitive",
+					"title": "AI Research Intern",
+					"city": "Sunnyvale, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "r-d-summer-intern-2027-us-on-site-clo-virtual-fashion-539e91e2",
 					"company": "CLO Virtual Fashion",
 					"title": "R&D, Summer Intern (2027) - US (On-Site)",
 					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "data-center-engineering-project-management-summer-2027-sau-jll-saudi-arabia-0dc7397c",
+					"company": "SAU-JLL Saudi Arabia",
+					"title": "Data Center Engineering & Project Management Summer 2027 Internship - Bear, DE",
+					"city": "Bear, DE",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "engineering-summer-2027-internship-brooklyn-ny-sau-jll-saudi-arabia-8ebfa327",
+					"company": "SAU-JLL Saudi Arabia",
+					"title": "Engineering Summer 2027 Internship - Brooklyn, NY",
+					"city": "Brooklyn, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "intern-cintas-27c7c217",
+					"company": "Cintas",
+					"title": "Intern",
+					"city": "Lawrenceville, GA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "intern-cintas-01054c00",
+					"company": "Cintas",
+					"title": "Intern",
+					"city": "Grand Prairie, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "ivlp-intern-ii-spring-world-learning-09161106",
+					"company": "World Learning",
+					"title": "IVLP Intern II Spring",
+					"city": "Washington, DC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "18.40 – 20.10 / hour",
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "ivlp-intern-i-spring-world-learning-12c152f3",
+					"company": "World Learning",
+					"title": "IVLP Intern I, Spring",
+					"city": "Washington, DC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "18.40 – 20.10 / hour",
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "strategic-operations-intern-graspium-3b42aaa8",
+					"company": "Graspium",
+					"title": "Strategic Operations Intern",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "operations"
+				},
+				{
+					"slug": "growth-marketing-intern-new-grad-graspium-68a949c1",
+					"company": "Graspium",
+					"title": "Growth & Marketing Intern / New-Grad",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "marketing"
+				},
+				{
+					"slug": "founder-associate-intern-graspium-2fb4d96d",
+					"company": "Graspium",
+					"title": "Founder Associate Intern",
+					"city": "San Francisco, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "unity-bank-internship-861619ee",
+					"company": "Unity Bank",
+					"title": "Unity Bank Internship",
+					"city": "Clinton, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "20 / hour",
+					"posted": "2026-12-24",
+					"category": "finance"
+				},
+				{
+					"slug": "founder-associate-intern-clera-bcbeae5a",
+					"company": "Clera",
+					"title": "Founder Associate Intern",
+					"city": "San Francisco, CA",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -1301,17 +1741,6 @@
 					"salary": null,
 					"posted": "2026-12-23",
 					"category": "other"
-				},
-				{
-					"slug": "applied-ai-engineer-intern-quera-computing-inc-8a7d4531",
-					"company": "QuEra Computing, Inc.",
-					"title": "Applied AI Engineer-Intern",
-					"city": "Boston, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$40 – $45",
-					"posted": "2026-12-23",
-					"category": "software-engineering"
 				},
 				{
 					"slug": "finance-intern-capital-region-airport-8f19094f",
@@ -5296,6 +5725,17 @@
 					"category": "other"
 				},
 				{
+					"slug": "brand-incubation-project-intern-tiktok-shop-us-operation-6687fea6",
+					"company": "TikTok",
+					"title": "Brand Incubation Project Intern (TikTok Shop - US Operation) - 2027 Start",
+					"city": "Seattle, WA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "marketing"
+				},
+				{
 					"slug": "talent-acquisition-intern-product-and-design-2027-start-tiktok-bc9fb07e",
 					"company": "TikTok",
 					"title": "Talent Acquisition Intern (Product and Design) - 2027 Start",
@@ -5305,6 +5745,17 @@
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "other"
+				},
+				{
+					"slug": "merchant-acquisition-incubation-operations-project-intern-tiktok-c3edeead",
+					"company": "TikTok",
+					"title": "Merchant Acquisition & Incubation Operations Project Intern (TikTok Shop - US Operation) - 2027 Start",
+					"city": "Seattle, WA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "operations"
 				},
 				{
 					"slug": "flight-test-engineer-skillbridge-anduril-industries-20f111a8",
@@ -5459,6 +5910,28 @@
 					"salary": "$27 – $43",
 					"posted": "2026-12-22",
 					"category": "software-engineering"
+				},
+				{
+					"slug": "intern-research-development-summer-2027-epiroc-30707538",
+					"company": "Epiroc",
+					"title": "Intern - Research & Development (Summer 2027)",
+					"city": "Dexter, MI",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$20 – $23",
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "production-engineer-intern-summer-2027-epiroc-2f9a979a",
+					"company": "Epiroc",
+					"title": "Production Engineer Intern (Summer 2027)",
+					"city": "Delhi, IA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$20 – $23",
+					"posted": "2026-12-22",
+					"category": "hardware-engineering"
 				},
 				{
 					"slug": "researcher-intern-image-frame-investment-uk-7f81c41b",
@@ -9113,17 +9586,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "cook-general-internship-accorhotel-827e6d04",
-					"company": "AccorHotel",
-					"title": "Cook (General), Internship",
-					"city": "Kohala Coast, HI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$26.18",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
 					"slug": "water-engineer-intern-arcadis-3ae0214b",
 					"company": "Arcadis",
 					"title": "Water Engineer Intern",
@@ -10444,6 +10906,17 @@
 					"category": "hardware-engineering"
 				},
 				{
+					"slug": "software-engineer-project-intern-ai-agent-security-2027-bytedance-56e24b9a",
+					"company": "ByteDance",
+					"title": "Software Engineer Project Intern (AI Agent Security) - 2027 Start",
+					"city": "San Jose, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-21",
+					"category": "software-engineering"
+				},
+				{
 					"slug": "professional-internship-development-engineer-cement-cemex-f072fe6b",
 					"company": "Cemex",
 					"title": "PROFESSIONAL INTERNSHIP DEVELOPMENT ENGINEER CEMENT",
@@ -10541,482 +11014,21 @@
 					"salary": "$31 – $34",
 					"posted": "2026-12-21",
 					"category": "finance"
-				},
-				{
-					"slug": "supply-chain-intern-sourcing-innio-37786275",
-					"company": "INNIO",
-					"title": "Supply Chain Intern – Sourcing",
-					"city": "Waukesha, WI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
-				},
-				{
-					"slug": "supply-chain-intern-planning-inventory-innio-9afb2784",
-					"company": "INNIO",
-					"title": "Supply Chain Intern – Planning & Inventory",
-					"city": "Waukesha, WI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
-				},
-				{
-					"slug": "product-management-intern-innio-164541a5",
-					"company": "INNIO",
-					"title": "Product Management Intern",
-					"city": "Waukesha, WI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "2027-summer-internship-program-operational-technology-and-takeda-innovation-solutions-d1c20b0d",
-					"company": "Takeda Innovation Solutions Mexico S.A de C.V",
-					"title": "2027 Summer Internship Program: Operational Technology and Computerized Systems Engineering Validation Intern",
-					"city": "Brooklyn Park, MN",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
-				},
-				{
-					"slug": "2027-summer-internship-program-quality-control-training-takeda-innovation-solutions-a40e8088",
-					"company": "Takeda Innovation Solutions Mexico S.A de C.V",
-					"title": "2027 Summer Internship Program: Quality Control Training Specialist - Digital Learning Roadmap Intern",
-					"city": "Lexington, MA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "2027-summer-internship-program-enterprise-learning-and-takeda-innovation-solutions-45515b53",
-					"company": "Takeda Innovation Solutions Mexico S.A de C.V",
-					"title": "2027 Summer Internship Program: Enterprise Learning and Training Intern",
-					"city": "Hayden, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "2027-summer-internship-program-business-excellence-intern-takeda-innovation-solutions-82d8e438",
-					"company": "Takeda Innovation Solutions Mexico S.A de C.V",
-					"title": "2027 Summer Internship Program: Business Excellence Intern",
-					"city": "Round Lake Innovation Park, IL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "2027-summer-internship-program-quality-control-analytical-takeda-innovation-solutions-ed7c9702",
-					"company": "Takeda Innovation Solutions Mexico S.A de C.V",
-					"title": "2027 Summer Internship Program: Quality Control Analytical Intern",
-					"city": "Brooklyn Park, MN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "2027-summer-base-finance-intern-can-canada-796b22bd",
-					"company": "CAN Canada",
-					"title": "2027 Summer BaSE Finance Intern",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "finance"
-				},
-				{
-					"slug": "grad-intern-manufacturing-and-clinical-supply-process-amgen-inc-c3853c15",
-					"company": "Amgen Inc.",
-					"title": "Grad Intern - Manufacturing and Clinical Supply - Process Development (Summer 2027)",
-					"city": "Thousand Oaks, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "sox-intern-summer-2027-6-months-parsons-technical-services-inc-e397bd6f",
-					"company": "Parsons Technical Services, Inc.",
-					"title": "SOX Intern Summer 2027 (6 months)",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "Remote",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "children-s-justice-coordinator-administrative-intern-childhelp-d8b186bc",
-					"company": "CHILDHELP",
-					"title": "Children's Justice Coordinator Administrative Intern",
-					"city": "Phoenix, AZ",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "intern-configuration-management-general-atomics-b8d9a26e",
-					"company": "General Atomics",
-					"title": "Intern - Configuration Management",
-					"city": "Poway, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "39,000 – 58,125",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "st-intern-hitachi-vantara-35666bc1",
-					"company": "Hitachi Vantara",
-					"title": "ST Intern",
-					"city": "Mount Pleasant, PA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "finance-manager-intern-cowboy-space-b3d4613d",
-					"company": "Cowboy Space",
-					"title": "Finance Manager Intern",
-					"city": "Kent, WA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "finance"
-				},
-				{
-					"slug": "intern-data-management-and-governance-3556-vse-aviation-e0f6aef8",
-					"company": "VSE AVIATION",
-					"title": "Intern - Data Management and Governance (3556)",
-					"city": "Miramar, FL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "intern-ultra-maritime-c5f04f79",
-					"company": "Ultra Maritime",
-					"title": "Intern",
-					"city": "Braintree, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "federal-work-study-social-work-intern-state-of-georgia-a5d24ff1",
-					"company": "State of Georgia",
-					"title": "Federal Work Study – Social Work Intern",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "intern-engineering-product-validation-microchip-technology-968b0243",
-					"company": "Microchip Technology",
-					"title": "Intern-Engineering (Product Validation)",
-					"city": "Chandler, AZ",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "logic-design-intern-summer-2027-north-reading-ma-teradyne-0abf0d98",
-					"company": "Teradyne",
-					"title": "Logic Design Intern, Summer 2027 (North Reading, MA)",
-					"city": "North Reading, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$25.50 – $47.00",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "temporary-animal-care-undergraduate-intern-spring-2027-mecklenburg-county-45bdf402",
-					"company": "Mecklenburg County",
-					"title": "Temporary Animal Care Undergraduate Intern- Spring 2027",
-					"city": "Huntersville, NC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "college-intern-summer-2027-business-capability-excellus-bluecross-blueshield-6d767e19",
-					"company": "Excellus BlueCross BlueShield",
-					"title": "College Intern - Summer 2027 - Business Capability Transformation",
-					"city": "Rochester",
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "college-intern-spring-2027-telecommunications-team-excellus-bluecross-blueshield-a36b82c5",
-					"company": "Excellus BlueCross BlueShield",
-					"title": "College Intern - Spring 2027 - Telecommunications Team",
-					"city": "Rochester",
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "hardware-engineering"
-				},
-				{
-					"slug": "college-intern-spring-2027-salesforce-administration-excellus-bluecross-blueshield-f353e6ad",
-					"company": "Excellus BlueCross BlueShield",
-					"title": "College Intern - Spring 2027 - Salesforce Administration",
-					"city": "Rochester",
-					"country_code": "US",
-					"work_mode": null,
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "software-engineering"
-				},
-				{
-					"slug": "event-specialist-intern-veradigm-459f17cb",
-					"company": "Veradigm",
-					"title": "Event Specialist Intern",
-					"city": "Raleigh, NC",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "marketing"
-				},
-				{
-					"slug": "supply-chain-intern-franke-foodservice-d5ddbbbc",
-					"company": "Franke",
-					"title": "Supply Chain Intern - Franke FoodService",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
-				},
-				{
-					"slug": "operations-production-intern-franke-foodservice-c24043b9",
-					"company": "Franke",
-					"title": "Operations & Production Intern - Franke FoodService",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
-				},
-				{
-					"slug": "quality-intern-franke-foodservice-2757c2df",
-					"company": "Franke",
-					"title": "Quality Intern - Franke FoodService",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "sales-intern-franke-foodservice-0da88961",
-					"company": "Franke",
-					"title": "Sales Intern - Franke FoodService",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "customer-excellence-intern-franke-foodservice-3392843d",
-					"company": "Franke",
-					"title": "Customer Excellence Intern - Franke FoodService",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "human-resources-intern-franke-management-2d7e125c",
-					"company": "Franke",
-					"title": "Human Resources Intern - Franke Management",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "information-technology-business-systems-intern-franke-08547a82",
-					"company": "Franke",
-					"title": "Information Technology - Business Systems Intern - Franke Management",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "engineering-intern-research-development-franke-foodservice-caeed5cf",
-					"company": "Franke",
-					"title": "Engineering Intern, Research & Development - Franke Foodservice",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "finance-intern-franke-foodservice-39883a7f",
-					"company": "Franke",
-					"title": "Finance Intern - Franke FoodService",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "finance"
-				},
-				{
-					"slug": "information-technology-intern-franke-management-d4ae0f18",
-					"company": "Franke",
-					"title": "Information Technology Intern - Franke Management",
-					"city": "Smyrna, TN (Tennessee), TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "hcm-systems-intern-amh-fa944139",
-					"company": "AMH",
-					"title": "HCM Systems Intern",
-					"city": "Las Vegas, NV",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "intern-battery-materials-cabot-630b9ea5",
-					"company": "Cabot",
-					"title": "Intern - Battery Materials",
-					"city": "Billerica, MA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "dow-skillbridge-production-leadership-associate-flowers-foods-ff46dc01",
-					"company": "Flowers Foods",
-					"title": "DoW Skillbridge - Production Leadership Associate",
-					"city": "Norfolk, VA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "production-intern-retail-kitting-twelve-twelvenyc-com-e7efe17e",
-					"company": "Twelve (twelvenyc.com)",
-					"title": "Production Intern, Retail Kitting",
-					"city": "Brooklyn, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$22 / hour",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "rpc-kids-summer-intern-rockpointe-church-c5bfe51a",
-					"company": "RockPointe Church",
-					"title": "RPC Kids Summer Intern",
-					"city": "Flower Mound, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$8 / hour",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "engineering-internship-2027-iris-technology-86a89acb",
-					"company": "Iris Technology",
-					"title": "Engineering Internship 2027",
-					"city": "Irvine, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$17.50 – $25.00 / hour",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "2027-nespresso-finance-internal-controls-internship-nestle-8e7f63d5",
-					"company": "Nestlé",
-					"title": "2027 Nespresso Finance Internal Controls Internship",
-					"city": "New York City, NY",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$25 – $30",
-					"posted": "2026-12-21",
-					"category": "finance"
-				},
-				{
-					"slug": "stagiaire-en-gestion-des-categories-et-analyse-de-donnees-lactalis-25b93b54",
-					"company": "Lactalis",
-					"title": "Stagiaire en gestion des catégories et analyse de données - Été 2027 (8 mois)",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$22 – $25",
-					"posted": "2026-12-21",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "applied-ai-engineer-intern-quera-computing-inc-8a7d4531",
+					"company": "QuEra Computing, Inc.",
+					"title": "Applied AI Engineer-Intern",
+					"city": "Boston, MA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$40 – $45",
+					"posted": "2026-12-23",
+					"category": "software-engineering",
+					"closed_at": "2026-12-24"
+				},
 				{
 					"slug": "intern-electronics-design-engineer-spring-2028-heron-power-917c9576",
 					"company": "Heron Power",
