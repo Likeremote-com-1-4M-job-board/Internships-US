@@ -1,12 +1,12 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-27T05:49:36.922Z",
-		"hash": "6ed7b8c28180d34ef2eebbdcd8eae71abe866579a8f9c91f8124fe6925741916",
-		"open_total": 14620,
+		"generated_at": "2026-12-27T13:22:24.906Z",
+		"hash": "209b051f6003a4185e4341ba23ab40c52765a1d09cbd9784ec86b9e9d02ae2d0",
+		"open_total": 14609,
 		"regions": {
 			"us": {
-				"feed_count": 14620,
+				"feed_count": 14609,
 				"listed": 1000,
 				"closed": 800
 			}
