@@ -1,20 +1,42 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-26T21:52:31.507Z",
-		"hash": "02d7535cf582dfb431fde112e13c35ee5d7b9f0a357cf621548df1f140729f58",
-		"open_total": 14767,
+		"generated_at": "2026-12-27T05:49:36.922Z",
+		"hash": "6ed7b8c28180d34ef2eebbdcd8eae71abe866579a8f9c91f8124fe6925741916",
+		"open_total": 14620,
 		"regions": {
 			"us": {
-				"feed_count": 14767,
+				"feed_count": 14620,
 				"listed": 1000,
-				"closed": 794
+				"closed": 800
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "fws-student-worker-iii-off-campus-development-communication-devry-university-455ba657",
+					"company": "DeVry University",
+					"title": "FWS Student Worker III, Off Campus (Development & Communication Intern)",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "Remote",
+					"salary": null,
+					"posted": "2026-12-26",
+					"category": "marketing"
+				},
+				{
+					"slug": "intern-ai-for-material-science-futurewei-technologies-5108e5d8",
+					"company": "Futurewei Technologies",
+					"title": "Intern, AI for Material Science",
+					"city": "San Jose, CA",
+					"country_code": "US",
+					"work_mode": null,
+					"salary": "$18 – $59",
+					"posted": "2026-12-26",
+					"category": "software-engineering"
+				},
 				{
 					"slug": "virginia-it-agency-intern-commonwealth-of-virginia-c50a0eb3",
 					"company": "Commonwealth of Virginia",
@@ -223,6 +245,39 @@
 					"salary": null,
 					"posted": "2026-12-25",
 					"category": "other"
+				},
+				{
+					"slug": "intern-mechanical-engineering-lanteris-space-17273187",
+					"company": "Lanteris Space",
+					"title": "Intern, Mechanical Engineering",
+					"city": "San Jose, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "internship-logistics-time-studies-asml-3f2e3783",
+					"company": "ASML",
+					"title": "Internship - Logistics Time Studies",
+					"city": "Wilton, CT",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "operations"
+				},
+				{
+					"slug": "internship-logistics-time-studies-asml-6376b6ff",
+					"company": "ASML",
+					"title": "Internship- Logistics Time Studies",
+					"city": "Wilton, CT",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "operations"
 				},
 				{
 					"slug": "intern-electrical-engineering-thermal-invenergy-services-llc-0bcf1dab",
@@ -946,6 +1001,17 @@
 					"city": null,
 					"country_code": "US",
 					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-24",
+					"category": "other"
+				},
+				{
+					"slug": "teens-make-health-happen-marketing-communications-internship-healthcorps-80557e14",
+					"company": "HealthCorps",
+					"title": "Teens Make Health Happen Marketing & Communications Internship",
+					"city": "Egg Harbor Township, NJ",
+					"country_code": "US",
+					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-24",
 					"category": "other"
@@ -1912,17 +1978,6 @@
 					"company": "Attain Sports",
 					"title": "Summer 2027 Sales and Hospitality Intern - Frederick Keys",
 					"city": "Frederick, MD",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "other"
-				},
-				{
-					"slug": "atlantic-health-legal-intern-atlantic-health-system-6707d5fa",
-					"company": "Atlantic Health System",
-					"title": "Atlantic Health Legal Intern",
-					"city": "Morristown, NJ",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -4229,17 +4284,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "maintenance-intern-1st-shift-broken-bow-ok-tysonfoods-3977791c",
-					"company": "Tysonfoods",
-					"title": "Maintenance Intern (1st Shift) - Broken Bow, OK",
-					"city": "Broken Bow, OK",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "hardware-engineering"
-				},
-				{
 					"slug": "merchandising-intern-hunting-bass-pro-shops-4b33873a",
 					"company": "Bass Pro Shops",
 					"title": "Merchandising Intern-Hunting",
@@ -5087,17 +5131,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "2027-systems-engineering-intern-charlottesville-va-northrop-grumman-b96ec33b",
-					"company": "Northrop Grumman",
-					"title": "2027 Systems Engineering Intern – Charlottesville VA",
-					"city": "Charlottesville, VA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "other"
-				},
-				{
 					"slug": "intern-electronics-design-engineer-fall-2027-heron-power-e4b655aa",
 					"company": "Heron Power",
 					"title": "Intern, Electronics Design Engineer, Fall 2027",
@@ -5107,17 +5140,6 @@
 					"salary": null,
 					"posted": "2026-12-23",
 					"category": "hardware-engineering"
-				},
-				{
-					"slug": "2027-intern-business-management-northrop-grumman-713a0f08",
-					"company": "Northrop Grumman",
-					"title": "2027 Intern Business Management",
-					"city": "Melbourne, FL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-23",
-					"category": "other"
 				},
 				{
 					"slug": "internship-sustaining-operations-digital-solutions-396acb27",
@@ -7073,17 +7095,6 @@
 					"city": "Cambridge, MA",
 					"country_code": "US",
 					"work_mode": "Hybrid",
-					"salary": null,
-					"posted": "2026-12-22",
-					"category": "other"
-				},
-				{
-					"slug": "office-administration-intern-seasonal-ksmcpa-c66a2670",
-					"company": "Ksmcpa",
-					"title": "Office Administration Intern (Seasonal)",
-					"city": "Indianapolis, IN",
-					"country_code": "US",
-					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "other"
@@ -9465,17 +9476,6 @@
 					"category": "finance"
 				},
 				{
-					"slug": "hardware-engineering-intern-teradyne-agoura-hills-ca-9ff6a29d",
-					"company": "Teradyne",
-					"title": "Hardware Engineering Intern, (Teradyne, Agoura Hills, CA)",
-					"city": "Agoura Hills, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$25.50 – $47.00",
-					"posted": "2026-12-22",
-					"category": "hardware-engineering"
-				},
-				{
 					"slug": "intern-data-engineer-rio-tinto-1550cdce",
 					"company": "Rio Tinto",
 					"title": "Intern-Data Engineer",
@@ -9713,6 +9713,17 @@
 					"city": "CA",
 					"country_code": "US",
 					"work_mode": "Hybrid",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
+					"slug": "global-markets-summer-analyst-2028-internship-new-york-5b5dc0dd",
+					"company": "Bank of Montreal",
+					"title": "Global Markets Summer Analyst 2028 Internship - New York",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
 					"salary": null,
 					"posted": "2026-12-22",
 					"category": "other"
@@ -10345,17 +10356,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "student-intern-providence-bdddc7a8",
-					"company": "Providence",
-					"title": "Student Intern",
-					"city": "Portland, OR",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
 					"slug": "policy-and-advocacy-intern-washington-d-c-world-relief-e20d322b",
 					"company": "World Relief",
 					"title": "Policy and Advocacy Intern – Washington, D.C.",
@@ -10972,17 +10972,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "resolutions-claims-comprehensive-group-intern-united-educators-79ff39ba",
-					"company": "United Educators",
-					"title": "Resolutions (Claims) Comprehensive Group Intern",
-					"city": "Bethesda, MD",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$24",
-					"posted": "2026-12-21",
-					"category": "finance"
-				},
-				{
 					"slug": "research-scientist-intern-soft-materials-meta-6857be44",
 					"company": "Meta",
 					"title": "Research Scientist Intern, Soft Materials",
@@ -11014,9 +11003,92 @@
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "other"
+				},
+				{
+					"slug": "research-intern-algorithms-for-inference-acceleration-microsoft-17f58e2a",
+					"company": "Microsoft",
+					"title": "Research Intern - Algorithms for Inference Acceleration",
+					"city": "Mountain View, CA",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$6,810 – $13,480",
+					"posted": "2026-12-21",
+					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "atlantic-health-legal-intern-atlantic-health-system-6707d5fa",
+					"company": "Atlantic Health System",
+					"title": "Atlantic Health Legal Intern",
+					"city": "Morristown, NJ",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "maintenance-intern-1st-shift-broken-bow-ok-tysonfoods-3977791c",
+					"company": "Tysonfoods",
+					"title": "Maintenance Intern (1st Shift) - Broken Bow, OK",
+					"city": "Broken Bow, OK",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "2027-systems-engineering-intern-charlottesville-va-northrop-grumman-b96ec33b",
+					"company": "Northrop Grumman",
+					"title": "2027 Systems Engineering Intern – Charlottesville VA",
+					"city": "Charlottesville, VA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "2027-intern-business-management-northrop-grumman-713a0f08",
+					"company": "Northrop Grumman",
+					"title": "2027 Intern Business Management",
+					"city": "Melbourne, FL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-23",
+					"category": "other",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "office-administration-intern-seasonal-ksmcpa-c66a2670",
+					"company": "Ksmcpa",
+					"title": "Office Administration Intern (Seasonal)",
+					"city": "Indianapolis, IN",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other",
+					"closed_at": "2026-12-27"
+				},
+				{
+					"slug": "hardware-engineering-intern-teradyne-agoura-hills-ca-9ff6a29d",
+					"company": "Teradyne",
+					"title": "Hardware Engineering Intern, (Teradyne, Agoura Hills, CA)",
+					"city": "Agoura Hills, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$25.50 – $47.00",
+					"posted": "2026-12-22",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-27"
+				},
 				{
 					"slug": "intern-business-operations-wm-7cef6744",
 					"company": "WM",

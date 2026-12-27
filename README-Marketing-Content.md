@@ -4,12 +4,13 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 **Marketing & Content** · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-51 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+52 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **DeVry University** | 🆕 FWS Student Worker III, Off Campus (Development &amp; Communication Intern) | 🇺🇸 Remote | — | Remote | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/fws-student-worker-iii-off-campus-development-communication-devry-university-455ba657?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Cummins** | Marketing Summer Internship Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/marketing-summer-internship-positions-cummins-05366dfb?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Gh** | Consumer Marketing Intern | 🇺🇸 Palo Alto, CA | — | Hybrid | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/consumer-marketing-intern-gh-ad0b9cab?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Chartway Federal<br>Credit Union** | Summer Internship - Communications | 🇺🇸 Virginia Beach, VA | $18 | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-internship-communications-chartway-federal-credit-union-808a0931?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |

@@ -4,12 +4,14 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-54 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+56 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **ASML** | Internship - Logistics Time Studies | 🇺🇸 Wilton, CT | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-logistics-time-studies-asml-3f2e3783?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **ASML** | Internship- Logistics Time Studies | 🇺🇸 Wilton, CT | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-logistics-time-studies-asml-6376b6ff?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Cummins** | Purchasing Co-Op Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/purchasing-co-op-positions-cummins-bb1ea089?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Gh** | Business Operations Intern | 🇺🇸 Palo Alto, CA | — | Hybrid | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/business-operations-intern-gh-03ec99d0?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Chartway Federal<br>Credit Union** | Summer Internship - Project Manager | 🇺🇸 Virginia Beach, VA | $18 | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-internship-project-manager-chartway-federal-credit-union-629c5c57?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |

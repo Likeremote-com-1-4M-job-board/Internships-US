@@ -4,16 +4,16 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-67 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+66 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **City of New York** | 🆕 Tax Audit Intern | 🇺🇸 New York City, NY | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tax-audit-intern-city-of-new-york-183c4944?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **City of New York** | 🆕 Tax Audit Intern | 🇺🇸 New York City, NY | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tax-audit-intern-city-of-new-york-812b4711?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **Cummins** | 🆕 Finance Summer Internship Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-summer-internship-positions-cummins-a6aa13a7?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **Cummins** | 🆕 Accounting Summer Internship Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/accounting-summer-internship-positions-cummins-2319ad8f?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **City of New York** | Tax Audit Intern | 🇺🇸 New York City, NY | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tax-audit-intern-city-of-new-york-183c4944?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **City of New York** | Tax Audit Intern | 🇺🇸 New York City, NY | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tax-audit-intern-city-of-new-york-812b4711?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Cummins** | Finance Summer Internship Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-summer-internship-positions-cummins-a6aa13a7?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Cummins** | Accounting Summer Internship Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/accounting-summer-internship-positions-cummins-2319ad8f?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Museum of Modern<br>Art** | 2027 MoMA Summer Internship - Retail, Finance | 🇺🇸 New York City, NY | $6.2k | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2027-moma-summer-internship-retail-finance-museum-of-modern-art-b85866ae?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Summit Credit<br>Union** | Summer 2027 -Loan Operations Internship | 🇺🇸 Cottage Grove, WI | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-loan-operations-internship-summit-credit-union-2733ff0c?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Summit Credit<br>Union** | Summer 2027 -Risk Management Internship | 🇺🇸 Cottage Grove, WI | — | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-risk-management-internship-summit-credit-union-5823b050?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
@@ -79,7 +79,6 @@
 | **Ally Financial** | Summer 2027 Internship - Finance (CLT) | 🇺🇸 Detroit, MI | — | Remote | Dec 22 | 🔒 |
 | **Howmet Aerospace** | Finance Intern - Summer 2027 | 🇺🇸 La Porte, IN | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-intern-summer-2027-fa-exty-saasfaprod1-2305c58e?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **PURIS** | Accounting Intern | 🇺🇸 Minneapolis, MN | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/accounting-intern-puris-0d291cf6?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **United Educators** | Resolutions (Claims) Comprehensive Group Intern | 🇺🇸 Bethesda, MD | $24 | Hybrid | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/resolutions-claims-comprehensive-group-intern-united-educators-79ff39ba?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Louis Dreyfus<br>Company** | Trader Trainee Intern (Summer 2027) | 🇺🇸 Wilton, CT | — | On-site | Dec 18 | 🔒 |
 | **Pepperidge Farm,<br>Incorporated** | Finance Intern/Accounting Intern/Audit Intern 2027 | 🇺🇸 Camden, NJ | — | Hybrid | Dec 18 | 🔒 |
 | **CIBC** | 2028 Investment Banking Summer Analyst - Sports &amp; Entertainment | 🇺🇸 New York City, NY | — | On-site | Dec 18 | 🔒 |
