@@ -4,7 +4,7 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-84 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+83 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
@@ -81,7 +81,6 @@
 | **Faith<br>Technologies, Inc.** | Cybersecurity Internship -Summer 2027 | 🇺🇸 Menasha, WI | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/cybersecurity-internship-summer-2027-faith-technologies-inc-75ba33c4?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Faith<br>Technologies, Inc.** | AI Engineer Intern -Summer 2027 | 🇺🇸 Menasha, WI | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-engineer-intern-summer-2027-faith-technologies-inc-f451fbb5?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Amentum** | Intern - Software Engineer Summer Intern | 🇺🇸 Huntsville, AL | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-software-engineer-summer-intern-amentum-615094ff?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **T-Mobile USA, Inc.** | Summer 2027 CyberSecurity Engineer Internship | 🇺🇸 Atlanta, GA | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-cybersecurity-engineer-internship-t-mobile-usa-inc-4848fc8a?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Briggs &amp; Stratton** | Intern - Software Engineer | 🇺🇸 Wauwatosa, WI | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-software-engineer-briggs-stratton-028d15dd?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Capstone Research<br>Corporation** | Software Engineer Intern | 🇺🇸 Huntsville, AL | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/software-engineer-intern-capstone-research-corporation-14b5a157?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Synopsys** | Summer 2027 AI Engineer Intern | 🇺🇸 Sunnyvale, CA | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-ai-engineer-intern-synopsys-6737c771?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
@@ -90,6 +89,7 @@
 | **GD Information<br>Technology, Inc.** | Summer 2027 Software Development Internship | 🇺🇸 Falls Church, VA | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/church-summer-2027-software-development-internship-rq228406-67ae5129?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Markel Service<br>Inc.** | Markel 2027 IT Internship Program | 🇺🇸 Richmond, VA | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/s-job-richmond-va-markel-2027-it-internship-program-r0023805-f8d7cb4b?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **HD Supply<br>Management, LLC<br>(USA)** | Graduate Intern, Artificial Intelligence &amp; Data Science - Summer 2027 | 🇺🇸 Atlanta, GA | — | On-site | Dec 22 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/n-artificial-intelligence-data-science-summer-2027-r26004952-e9f7cfce?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **T-Mobile USA, Inc.** | Summer 2027 CyberSecurity Engineer Internship | 🇺🇸 Atlanta, GA | — | On-site | Dec 22 | 🔒 |
 | **Leidos** | AI/Automation Development Intern - Assessment &amp; Authorization | 🇺🇸 Remote | — | Remote | Dec 22 | 🔒 |
 | **Echo<br>Neurotechnologies** | ML Intern | 🇺🇸 San Francisco, CA | $35–50 | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ml-intern-echo-neurotechnologies-ab96b2aa?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **BEUMER Group** | AI Development Intern | 🇺🇸 Somerset, NJ | $25 | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/ai-development-intern-beumer-group-d444b303?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |

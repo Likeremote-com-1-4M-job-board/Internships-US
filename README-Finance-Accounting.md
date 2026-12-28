@@ -4,12 +4,13 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 **Finance & Accounting** · 🗂 [Other](README-Other.md)
 
-66 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+67 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **JPMorgan Chase** | 🆕 2028 Global Investment Banking Summer Analyst Program | 🇺🇸 New York City, NY | — | On-site | Dec 28 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/2028-global-investment-banking-summer-analyst-program-jpmorgan-chase-dd6cc3b4?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **City of New York** | Tax Audit Intern | 🇺🇸 New York City, NY | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tax-audit-intern-city-of-new-york-183c4944?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **City of New York** | Tax Audit Intern | 🇺🇸 New York City, NY | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/tax-audit-intern-city-of-new-york-812b4711?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Cummins** | Finance Summer Internship Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/finance-summer-internship-positions-cummins-a6aa13a7?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |

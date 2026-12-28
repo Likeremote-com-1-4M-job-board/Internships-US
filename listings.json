@@ -1,20 +1,42 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-28T06:41:29.646Z",
-		"hash": "cb87b77355cb5c3126de1193a7301c28905365930ef7eb547494ab316250a0aa",
-		"open_total": 14390,
+		"generated_at": "2026-12-28T22:30:33.662Z",
+		"hash": "96a9588de8d4591126f1ed99587a201a904ed6c3e274b200ccd3d4481f30ec9b",
+		"open_total": 14175,
 		"regions": {
 			"us": {
-				"feed_count": 14390,
+				"feed_count": 14175,
 				"listed": 1000,
-				"closed": 803
+				"closed": 806
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "2027-summer-student-nurse-intern-mount-sinai-health-system-bd1e6347",
+					"company": "Mount Sinai Health System",
+					"title": "2027 Summer Student Nurse Intern - Mount Sinai Health System",
+					"city": "NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "other"
+				},
+				{
+					"slug": "2028-global-investment-banking-summer-analyst-program-jpmorgan-chase-dd6cc3b4",
+					"company": "JPMorgan Chase",
+					"title": "2028 Global Investment Banking Summer Analyst Program",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-28",
+					"category": "finance"
+				},
 				{
 					"slug": "mechanical-engineering-intern-powell-industries-3a43a822",
 					"company": "Powell Industries",
@@ -508,6 +530,17 @@
 					"work_mode": "Hybrid",
 					"salary": null,
 					"posted": "2026-12-25",
+					"category": "other"
+				},
+				{
+					"slug": "community-engagement-intern-stcu-6d1faf95",
+					"company": "STCU",
+					"title": "Community Engagement Intern",
+					"city": "Liberty Lake, WA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$18.88 – $20.00",
+					"posted": "2026-12-24",
 					"category": "other"
 				},
 				{
@@ -7166,6 +7199,17 @@
 					"category": "software-engineering"
 				},
 				{
+					"slug": "practicums-and-internships-summer-2027-term-t-and-n-services-and-solutions-6efee2b3",
+					"company": "T and N Services and Solutions",
+					"title": "Practicums and Internships (Summer 2027 Term)",
+					"city": "Washington, DC",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other"
+				},
+				{
 					"slug": "intern-research-development-summer-2027-epiroc-30707538",
 					"company": "Epiroc",
 					"title": "Intern - Research & Development (Summer 2027)",
@@ -8860,17 +8904,6 @@
 					"category": "hardware-engineering"
 				},
 				{
-					"slug": "summer-2027-cybersecurity-engineer-internship-t-mobile-usa-inc-4848fc8a",
-					"company": "T-Mobile USA, Inc.",
-					"title": "Summer 2027 CyberSecurity Engineer Internship",
-					"city": "Atlanta, GA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-22",
-					"category": "software-engineering"
-				},
-				{
 					"slug": "intern-nurse-ii-baptist-memorial-health-care-78abe3bb",
 					"company": "Baptist Memorial Health Care",
 					"title": "Intern-Nurse II",
@@ -8935,17 +8968,6 @@
 					"salary": "$20",
 					"posted": "2026-12-22",
 					"category": "operations"
-				},
-				{
-					"slug": "construction-project-management-intern-data-center-summer-nvidia-061682e8",
-					"company": "Nvidia",
-					"title": "Construction Project Management Intern, Data Center – Summer 2027",
-					"city": "Santa Clara, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-22",
-					"category": "other"
 				},
 				{
 					"slug": "technical-marketing-engineer-intern-physical-ai-summer-2027-nvidia-4f145e2d",
@@ -9106,17 +9128,6 @@
 					"company": "Four Seasons Hotels and Resorts",
 					"title": "Rooms Intern",
 					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-22",
-					"category": "other"
-				},
-				{
-					"slug": "technology-undergraduate-intern-pnc-bank-na-d40493dc",
-					"company": "PNC Bank NA",
-					"title": "Technology Undergraduate Intern",
-					"city": "Pittsburgh, PA",
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": null,
@@ -11003,20 +11014,45 @@
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "other"
-				},
-				{
-					"slug": "engineering-intern-summer-2027-iris-aero-07307dfe",
-					"company": "Iris Aero",
-					"title": "Engineering Intern (Summer 2027)",
-					"city": "Vienna, VA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "summer-2027-cybersecurity-engineer-internship-t-mobile-usa-inc-4848fc8a",
+					"company": "T-Mobile USA, Inc.",
+					"title": "Summer 2027 CyberSecurity Engineer Internship",
+					"city": "Atlanta, GA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "software-engineering",
+					"closed_at": "2026-12-28"
+				},
+				{
+					"slug": "construction-project-management-intern-data-center-summer-nvidia-061682e8",
+					"company": "Nvidia",
+					"title": "Construction Project Management Intern, Data Center – Summer 2027",
+					"city": "Santa Clara, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other",
+					"closed_at": "2026-12-28"
+				},
+				{
+					"slug": "technology-undergraduate-intern-pnc-bank-na-d40493dc",
+					"company": "PNC Bank NA",
+					"title": "Technology Undergraduate Intern",
+					"city": "Pittsburgh, PA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other",
+					"closed_at": "2026-12-28"
+				},
 				{
 					"slug": "intern-mechanical-engineering-lanteris-space-17273187",
 					"company": "Lanteris Space",
