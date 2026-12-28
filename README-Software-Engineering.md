@@ -4,13 +4,14 @@
 
 💻 **Software Engineering** · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-83 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+84 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Futurewei<br>Technologies** | 🆕 Intern, AI for Material Science | 🇺🇸 San Jose, CA | $18–59 | — | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-ai-for-material-science-futurewei-technologies-5108e5d8?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **CLEAR - Corporate** | 🆕 Conversational AI &amp; Member Experience Intern | 🇺🇸 New York City, NY | $26 | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/conversational-ai-member-experience-intern-clear-corporate-a72491cc?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Futurewei<br>Technologies** | Intern, AI for Material Science | 🇺🇸 San Jose, CA | $18–59 | — | Dec 26 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-ai-for-material-science-futurewei-technologies-5108e5d8?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **City of New York** | Desktop Support Intern | 🇺🇸 New York City, NY | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/desktop-support-intern-city-of-new-york-230f5118?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Ericsson** | AI and Automation Engineer Intern | 🇺🇸 Plano, TX | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/networks-toai-intern-778e80d0?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Summit Credit<br>Union** | Summer 2027 - Software Engineer Internship | 🇺🇸 Cottage Grove, WI | — | Hybrid | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/summer-2027-software-engineer-internship-summit-credit-union-71e08a20?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |

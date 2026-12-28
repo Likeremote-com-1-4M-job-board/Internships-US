@@ -4,12 +4,14 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ **Operations & Management** · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 [Hardware Engineering](README-Hardware-Engineering.md) · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-56 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+57 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Powell Industries** | 🆕 Strategic Sourcing Intern | 🇺🇸 Houston, TX | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/strategic-sourcing-intern-powell-industries-25c23dc4?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **CLEAR - Corporate** | 🆕 Strategic Operations Intern | 🇺🇸 New York City, NY | $26 | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/strategic-operations-intern-clear-corporate-fdd097a1?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **ASML** | Internship - Logistics Time Studies | 🇺🇸 Wilton, CT | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-logistics-time-studies-asml-3f2e3783?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **ASML** | Internship- Logistics Time Studies | 🇺🇸 Wilton, CT | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/internship-logistics-time-studies-asml-6376b6ff?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Cummins** | Purchasing Co-Op Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/purchasing-co-op-positions-cummins-bb1ea089?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
@@ -66,7 +68,6 @@
 | **Eaton Corporation** | Operations 2027 Summer Intern | 🇺🇸 Asheville, NC | $20.77–25.98 | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/operations-2027-summer-intern-eaton-corporation-12449a82?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **PURIS** | Supply Chain &amp; Procurement Systems Intern | 🇺🇸 Minneapolis, MN | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/supply-chain-procurement-systems-intern-puris-de5b7944?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Henry Ford Health** | College Intern Product Operations (Hybrid in Troy, MI) - Health Alliance Plan | 🇺🇸 Troy, MI | — | Hybrid | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/college-intern-product-operations-hybrid-in-troy-mi-health-henry-ford-health-6aa89ac4?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
-| **EquipmentShare** | Intern: Warehouse Associate | 🇺🇸 Columbia, MO | — | On-site | Dec 21 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-warehouse-associate-equipmentshare-70cb534b?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **HDR** | Transportation Engineering Intern | 🇺🇸 Salt Lake City, UT | — | On-site | Dec 21 | 🔒 |
 | **Marmon Holdings** | Category Manager Intern | 🇺🇸 Chicago, IL | — | Hybrid | Dec 21 | 🔒 |
 | **Progress Rail** | Supply Chain Intern | 🇺🇸 La Grange, IL | $22.16–36.90 | On-site | Dec 18 | 🔒 |

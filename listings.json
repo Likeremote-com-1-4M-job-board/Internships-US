@@ -1,20 +1,218 @@
 {
 	"meta": {
 		"repo": "Likeremote-com-1-4M-job-board/Internships-US",
-		"generated_at": "2026-12-27T22:19:10.335Z",
-		"hash": "1ea6de040d2b23c90fc90b312076e132a83ac3c00c67e72fb08623afa9c95e30",
-		"open_total": 14528,
+		"generated_at": "2026-12-28T06:41:29.646Z",
+		"hash": "cb87b77355cb5c3126de1193a7301c28905365930ef7eb547494ab316250a0aa",
+		"open_total": 14390,
 		"regions": {
 			"us": {
-				"feed_count": 14528,
+				"feed_count": 14390,
 				"listed": 1000,
-				"closed": 800
+				"closed": 803
 			}
 		}
 	},
 	"regions": {
 		"us": {
 			"open": [
+				{
+					"slug": "mechanical-engineering-intern-powell-industries-3a43a822",
+					"company": "Powell Industries",
+					"title": "Mechanical Engineering Intern",
+					"city": "Houston, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "electrical-engineering-intern-powell-industries-7a4ebcc9",
+					"company": "Powell Industries",
+					"title": "Electrical Engineering Intern",
+					"city": "Houston, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "corporate-sales-intern-powell-industries-e405077c",
+					"company": "Powell Industries",
+					"title": "Corporate Sales Intern",
+					"city": "Houston, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "manufacturing-engineering-intern-powell-industries-31c6db7e",
+					"company": "Powell Industries",
+					"title": "Manufacturing Engineering Intern",
+					"city": "Northlake, IL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "hardware-engineering"
+				},
+				{
+					"slug": "strategic-sourcing-intern-powell-industries-25c23dc4",
+					"company": "Powell Industries",
+					"title": "Strategic Sourcing Intern",
+					"city": "Houston, TX",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "operations"
+				},
+				{
+					"slug": "engineering-intern-clear-corporate-71da0eb7",
+					"company": "CLEAR - Corporate",
+					"title": "Engineering Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$50",
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "product-intern-travel-clear-corporate-27be8dab",
+					"company": "CLEAR - Corporate",
+					"title": "Product Intern, Travel",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$45",
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "product-intern-c1-clear-corporate-22a1111c",
+					"company": "CLEAR - Corporate",
+					"title": "Product Intern, C1",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$45",
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "channel-partnerships-mba-intern-clear-corporate-b2e6b24d",
+					"company": "CLEAR - Corporate",
+					"title": "Channel Partnerships MBA Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$30",
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "brand-protection-security-intelligence-intern-clear-corporate-6feb021b",
+					"company": "CLEAR - Corporate",
+					"title": "Brand Protection & Security Intelligence Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$45",
+					"posted": "2026-12-27",
+					"category": "marketing"
+				},
+				{
+					"slug": "conversational-ai-member-experience-intern-clear-corporate-a72491cc",
+					"company": "CLEAR - Corporate",
+					"title": "Conversational AI & Member Experience Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$26",
+					"posted": "2026-12-27",
+					"category": "software-engineering"
+				},
+				{
+					"slug": "strategic-operations-intern-clear-corporate-fdd097a1",
+					"company": "CLEAR - Corporate",
+					"title": "Strategic Operations Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$26",
+					"posted": "2026-12-27",
+					"category": "operations"
+				},
+				{
+					"slug": "marketing-project-coordinator-intern-clear-corporate-76f01ad4",
+					"company": "CLEAR - Corporate",
+					"title": "Marketing Project Coordinator Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$26",
+					"posted": "2026-12-27",
+					"category": "marketing"
+				},
+				{
+					"slug": "revenue-operations-intern-clear-corporate-9c1dfb4b",
+					"company": "CLEAR - Corporate",
+					"title": "Revenue Operations Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$26",
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "revenue-enablement-intern-clear-corporate-ef6e7127",
+					"company": "CLEAR - Corporate",
+					"title": "Revenue Enablement Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$26",
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "content-creative-intern-clear-corporate-d8bb88dd",
+					"company": "CLEAR - Corporate",
+					"title": "Content & Creative Intern",
+					"city": "New York City, NY",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$26",
+					"posted": "2026-12-27",
+					"category": "marketing"
+				},
+				{
+					"slug": "summer-internship-program-pruitthealth-12e93db3",
+					"company": "PruittHealth",
+					"title": "Summer Internship Program",
+					"city": "Norcross, GA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-27",
+					"category": "other"
+				},
+				{
+					"slug": "product-engineer-intern-mobile-clera-c1728b7e",
+					"company": "Clera",
+					"title": "Product Engineer Intern, Mobile",
+					"city": null,
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": "$4,000 – $8,000 / month",
+					"posted": "2026-12-27",
+					"category": "other"
+				},
 				{
 					"slug": "fws-student-worker-iii-off-campus-development-communication-devry-university-455ba657",
 					"company": "DeVry University",
@@ -245,17 +443,6 @@
 					"salary": null,
 					"posted": "2026-12-25",
 					"category": "other"
-				},
-				{
-					"slug": "intern-mechanical-engineering-lanteris-space-17273187",
-					"company": "Lanteris Space",
-					"title": "Intern, Mechanical Engineering",
-					"city": "San Jose, CA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-25",
-					"category": "hardware-engineering"
 				},
 				{
 					"slug": "internship-logistics-time-studies-asml-3f2e3783",
@@ -2245,17 +2432,6 @@
 					"country_code": "US",
 					"work_mode": "On-site",
 					"salary": "$44 – $63",
-					"posted": "2026-12-23",
-					"category": "other"
-				},
-				{
-					"slug": "civil-engineering-intern-trilon-group-8f354de4",
-					"company": "Trilon Group",
-					"title": "Civil Engineering Intern",
-					"city": "Cape may, NJ",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$24 – $27 / hour",
 					"posted": "2026-12-23",
 					"category": "other"
 				},
@@ -8915,17 +9091,6 @@
 					"category": "other"
 				},
 				{
-					"slug": "long-term-internship-a320-liaison-engineering-airbus-helicopters-inc-5ad52129",
-					"company": "Airbus Helicopters, Inc.",
-					"title": "Long-Term Internship - A320 Liaison Engineering",
-					"city": "Mobile, AL",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-22",
-					"category": "other"
-				},
-				{
 					"slug": "food-and-beverage-intern-four-seasons-hotels-and-fba9c8d9",
 					"company": "Four Seasons Hotels and Resorts",
 					"title": "Food and Beverage Intern",
@@ -10849,174 +11014,45 @@
 					"salary": null,
 					"posted": "2026-12-21",
 					"category": "other"
-				},
-				{
-					"slug": "2027-engineering-intern-ms-phd-infrastructure-onboard-motional-77f22eec",
-					"company": "Motional",
-					"title": "2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System)",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "houston-public-works-internship-bge-inc-4df5352f",
-					"company": "BGE, Inc",
-					"title": "HOUSTON - Public Works, Internship",
-					"city": "Houston, TX",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "nuclear-materials-ultrasonic-analysis-intern-summer-2027-idaho-national-laboratory-e49b851d",
-					"company": "Idaho National Laboratory",
-					"title": "Nuclear Materials Ultrasonic Analysis Intern - Summer 2027",
-					"city": "Idaho Falls, ID",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$32.41 – $37.73",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "aerial-mapping-intern-ayres-associates-9afb0cfc",
-					"company": "Ayres Associates",
-					"title": "Aerial Mapping Intern",
-					"city": "Madison, WI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "intern-warehouse-associate-equipmentshare-70cb534b",
-					"company": "EquipmentShare",
-					"title": "Intern: Warehouse Associate",
-					"city": "Columbia, MO",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "operations"
-				},
-				{
-					"slug": "human-resources-safety-co-op-amsted-rail-2446c08f",
-					"company": "Amsted Rail",
-					"title": "Human Resources & Safety CO-OP",
-					"city": "Hammond, IN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "intern-land-survey-ayres-associates-451a61b9",
-					"company": "Ayres Associates",
-					"title": "Intern - Land Survey",
-					"city": "Waukesha, WI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "intern-co-op-construction-management-ayres-associates-bf132474",
-					"company": "Ayres Associates",
-					"title": "Intern/Co-Op - Construction Management",
-					"city": "Waukesha, WI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "internship-civil-engineering-transportation-ayres-associates-a633e4d9",
-					"company": "Ayres Associates",
-					"title": "Internship - Civil Engineering - Transportation",
-					"city": "Green Bay, WI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "internship-co-op-civil-engineering-ayres-associates-2b50c872",
-					"company": "Ayres Associates",
-					"title": "Internship/Co-Op - Civil Engineering",
-					"city": "Waukesha, WI",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "federal-relations-summer-intern-university-of-alaska-1d05f888",
-					"company": "University of Alaska",
-					"title": "Federal Relations Summer Intern",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$18.85",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "research-scientist-intern-soft-materials-meta-6857be44",
-					"company": "Meta",
-					"title": "Research Scientist Intern, Soft Materials",
-					"city": "Redmond, WA",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$7,313 – $12,667 / month",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "construction-management-intern-onsite-guidewell-e81dfd52",
-					"company": "GuideWell",
-					"title": "Construction Management Intern – Onsite",
-					"city": null,
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": "$14 – $23",
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "hospitality-internship-marriott-international-fdc53499",
-					"company": "Marriott International",
-					"title": "Hospitality Internship",
-					"city": "Nashville, TN",
-					"country_code": "US",
-					"work_mode": "On-site",
-					"salary": null,
-					"posted": "2026-12-21",
-					"category": "other"
-				},
-				{
-					"slug": "research-intern-algorithms-for-inference-acceleration-microsoft-17f58e2a",
-					"company": "Microsoft",
-					"title": "Research Intern - Algorithms for Inference Acceleration",
-					"city": "Mountain View, CA",
-					"country_code": "US",
-					"work_mode": "Hybrid",
-					"salary": "$6,810 – $13,480",
-					"posted": "2026-12-21",
-					"category": "other"
 				}
 			],
 			"closed": [
+				{
+					"slug": "intern-mechanical-engineering-lanteris-space-17273187",
+					"company": "Lanteris Space",
+					"title": "Intern, Mechanical Engineering",
+					"city": "San Jose, CA",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-25",
+					"category": "hardware-engineering",
+					"closed_at": "2026-12-28"
+				},
+				{
+					"slug": "civil-engineering-intern-trilon-group-8f354de4",
+					"company": "Trilon Group",
+					"title": "Civil Engineering Intern",
+					"city": "Cape may, NJ",
+					"country_code": "US",
+					"work_mode": "Hybrid",
+					"salary": "$24 – $27 / hour",
+					"posted": "2026-12-23",
+					"category": "other",
+					"closed_at": "2026-12-28"
+				},
+				{
+					"slug": "long-term-internship-a320-liaison-engineering-airbus-helicopters-inc-5ad52129",
+					"company": "Airbus Helicopters, Inc.",
+					"title": "Long-Term Internship - A320 Liaison Engineering",
+					"city": "Mobile, AL",
+					"country_code": "US",
+					"work_mode": "On-site",
+					"salary": null,
+					"posted": "2026-12-22",
+					"category": "other",
+					"closed_at": "2026-12-28"
+				},
 				{
 					"slug": "atlantic-health-legal-intern-atlantic-health-system-6707d5fa",
 					"company": "Atlantic Health System",

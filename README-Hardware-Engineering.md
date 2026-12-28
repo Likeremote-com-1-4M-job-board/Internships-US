@@ -4,14 +4,17 @@
 
 💻 [Software Engineering](README-Software-Engineering.md) · ⚙️ [Operations & Management](README-Operations-Management.md) · 📣 [Marketing & Content](README-Marketing-Content.md) · 🔧 **Hardware Engineering** · 💰 [Finance & Accounting](README-Finance-Accounting.md) · 🗂 [Other](README-Other.md)
 
-98 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
+100 open internships in this category. Press **Apply** to open the job on likeremote.com. This list updates by itself every 6 hours.
 
 ## 🇺🇸 United States
 
 | Company | Role | Location | Salary | Work mode | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Lanteris Space** | Intern, Mechanical Engineering | 🇺🇸 San Jose, CA | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-mechanical-engineering-lanteris-space-17273187?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Powell Industries** | 🆕 Mechanical Engineering Intern | 🇺🇸 Houston, TX | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/mechanical-engineering-intern-powell-industries-3a43a822?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Powell Industries** | 🆕 Electrical Engineering Intern | 🇺🇸 Houston, TX | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/electrical-engineering-intern-powell-industries-7a4ebcc9?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Powell Industries** | 🆕 Manufacturing Engineering Intern | 🇺🇸 Northlake, IL | — | On-site | Dec 27 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/manufacturing-engineering-intern-powell-industries-31c6db7e?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Invenergy Services<br>LLC** | Intern, Electrical Engineering (Thermal) | 🇺🇸 Chicago, IL | — | On-site | Dec 25 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/intern-electrical-engineering-thermal-invenergy-services-llc-0bcf1dab?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
+| **Lanteris Space** | Intern, Mechanical Engineering | 🇺🇸 San Jose, CA | — | On-site | Dec 25 | 🔒 |
 | **Cummins** | Manufacturing Summer Internship Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/manufacturing-summer-internship-positions-cummins-0b8fd3c1?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Cummins** | Manufacturing Co-Op Positions | 🇺🇸 Columbus, IN | $3.7k–4.4k | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/manufacturing-co-op-positions-cummins-f963d838?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
 | **Cummins** | Electronic Systems - Co-Op Positions | 🇺🇸 Columbus, IN | $3.9k–5k | On-site | Dec 24 | [<img src="assets/apply.svg" alt="Apply" width="118" height="36">](https://likeremote.com/jobs/electronic-systems-co-op-positions-cummins-be8a4845?utm_source=github&utm_medium=readme&utm_campaign=internships-us) |
